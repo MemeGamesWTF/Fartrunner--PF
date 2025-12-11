@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2uistate>
+    <!--This is a UI state file - its content describes the user interface settings when the project was last open.
+It is entirely optional and the project will load without it.  If you are placing the project under source control,
+you probably do not want to add any .uistate.xml files to the repository.-->
+    <configurations>
+        <active>
+            <configuration name="HTML5" />
+        </active>
+        <display name="HTML5" />
+    </configurations>
+    <open-tabs>
+        <layout order="0">Layout 1</layout>
+        <event-sheet active="1" order="1">Event sheet 1</event-sheet>
+    </open-tabs>
+    <properties>
+        <property expanded="1" name="About" />
+        <property expanded="1" name="Project settings" />
+        <property expanded="0" name="Window Size" />
+        <property expanded="1" name="Configuration Settings" />
+    </properties>
+    <families-expanded root="1">
+        <family expanded="0" name="Grounditems" />
+        <family expanded="0" name="Platforms" />
+    </families-expanded>
+    <folders-expanded>
+        <folder expanded="1" path="object-folder/" />
+        <folder expanded="1" path="layout-folder/" />
+        <folder expanded="1" path="event-folder/" />
+        <folder expanded="1" path="file-folder/" />
+        <folder expanded="1" path="sound-folder/" />
+        <folder expanded="1" path="music-folder/" />
+        <folder expanded="0" path="file-folder/Icons/" />
+        <folder expanded="1" path="animation-folder/PlayerStatus/" />
+        <folder expanded="1" path="animation-folder/Ground/" />
+        <folder expanded="1" path="animation-folder/Playercontroller/" />
+        <folder expanded="1" path="animation-folder/moveF/" />
+        <folder expanded="1" path="animation-folder/GroundCollision/" />
+        <folder expanded="1" path="animation-folder/mountain/" />
+        <folder expanded="1" path="animation-folder/Platform1/" />
+        <folder expanded="1" path="animation-folder/PlatformCollision1/" />
+        <folder expanded="1" path="animation-folder/PlatformCollision2/" />
+        <folder expanded="1" path="animation-folder/PlatformCollision3/" />
+        <folder expanded="1" path="animation-folder/Platform2/" />
+        <folder expanded="1" path="animation-folder/Platform3/" />
+        <folder expanded="1" path="animation-folder/Destroyer/" />
+        <folder expanded="1" path="animation-folder/PlatformSpawner1/" />
+        <folder expanded="1" path="animation-folder/PlatformSpawner2/" />
+        <folder expanded="1" path="animation-folder/PlatformSpawner3/" />
+        <folder expanded="1" path="animation-folder/Sewer/" />
+        <folder expanded="1" path="animation-folder/Fish/" />
+        <folder expanded="1" path="animation-folder/Sewerover/" />
+        <folder expanded="1" path="animation-folder/Splash/" />
+        <folder expanded="1" path="animation-folder/HUD/" />
+        <folder expanded="1" path="animation-folder/Life/" />
+        <folder expanded="1" path="animation-folder/Camera/" />
+        <folder expanded="1" path="animation-folder/Lifebar/" />
+        <folder expanded="1" path="animation-folder/Pipe/" />
+        <folder expanded="1" path="animation-folder/Pipspawner/" />
+        <folder expanded="1" path="animation-folder/PoopSpawner/" />
+        <folder expanded="1" path="animation-folder/Fart/" />
+        <folder expanded="1" path="animation-folder/Poop/" />
+        <folder expanded="1" path="animation-folder/Fartcoin/" />
+        <folder expanded="1" path="animation-folder/Fartcoin2/" />
+        <folder expanded="1" path="animation-folder/Coinspawner/" />
+        <folder expanded="1" path="animation-folder/Clouds/" />
+        <folder expanded="1" path="animation-folder/Commode/" />
+        <folder expanded="1" path="animation-folder/Shit/" />
+        <folder expanded="1" path="animation-folder/WTFFlag/" />
+        <folder expanded="1" path="animation-folder/Points/" />
+        <folder expanded="1" path="animation-folder/pointsspawner/" />
+        <folder expanded="1" path="animation-folder/goLeft/" />
+        <folder expanded="1" path="animation-folder/goRight/" />
+        <folder expanded="1" path="animation-folder/Jump/" />
+        <folder expanded="1" path="animation-folder/Sprite/" />
+        <folder expanded="1" path="animation-folder/PipeCollision/" />
+        <folder expanded="1" path="animation-folder/Solidpipe/" />
+        <folder expanded="1" path="animation-folder/Damagehit/" />
+        <folder expanded="1" path="animation-folder/Sprite2/" />
+        <folder expanded="1" path="animation-folder/LogoPNG/" />
+        <folder expanded="1" path="animation-folder/WTFCoin/" />
+        <folder expanded="1" path="animation-folder/Info/" />
+        <folder expanded="1" path="animation-folder/Scoreboard/" />
+        <folder expanded="1" path="animation-folder/Group2/" />
+        <folder expanded="1" path="animation-folder/Lifeline/" />
+        <folder expanded="1" path="animation-folder/Back/" />
+    </folders-expanded>
+</c2uistate>

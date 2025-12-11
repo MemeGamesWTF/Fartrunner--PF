@@ -1,0 +1,1811 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2project>
+    <name>Fartcoin</name>
+    <description></description>
+    <version>1.0.0.0</version>
+    <author>Unreal0044</author>
+    <author-email></author-email>
+    <author-website>https://memegames.wtf/</author-website>
+    <app-id></app-id>
+    <unique-id>2m2oqhlgof90t</unique-id>
+    <saved-with-version>28000</saved-with-version>
+    <used-plugins>
+        <plugin author="Scirra" id="Audio" version="1">Audio</plugin>
+        <plugin author="Scirra" id="Browser" version="1">Browser</plugin>
+        <plugin author="Scirra" id="Keyboard" version="1">Keyboard</plugin>
+        <plugin author="Scirra" id="Particles" version="1">Particles</plugin>
+        <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
+        <plugin author="Scirra" id="Spritefont2" version="1">Sprite font</plugin>
+        <plugin author="Scirra" id="Text" version="1">Text</plugin>
+        <plugin author="Scirra" id="Touch" version="1">Touch</plugin>
+    </used-plugins>
+    <used-behaviors>
+        <behavior author="Scirra" id="Bullet" version="1">Bullet</behavior>
+        <behavior author="Scirra" id="Flash" version="1">Flash</behavior>
+        <behavior author="Scirra" id="Pin" version="1">Pin</behavior>
+        <behavior author="Scirra" id="Platform" version="1">Platform</behavior>
+        <behavior author="Scirra" id="Sin" version="1">Sine</behavior>
+        <behavior author="Scirra" id="bound" version="1">Bound to layout</behavior>
+        <behavior author="Yeremia AI (lunarray)" id="rex_lunarray_Tween_mod" version="0.100000001">EaseTween Mod</behavior>
+        <behavior author="Scirra" id="scrollto" version="1">Scroll To</behavior>
+        <behavior author="Scirra" id="solid" version="1">Solid</behavior>
+        <behavior author="Scirra" id="wrap" version="1">Wrap</behavior>
+    </used-behaviors>
+    <used-effects>
+        <effect author="Scirra" id="overlay">Overlay</effect>
+        <effect author="Viktor Korsun" id="waterbg">Water background</effect>
+    </used-effects>
+    <configurations>
+        <configuration exporter-descname="HTML5" exporter-id="html5" name="HTML5" />
+    </configurations>
+    <window-size>
+        <width>480</width>
+        <height>854</height>
+    </window-size>
+    <pixel-rounding>0</pixel-rounding>
+    <preview-effects>1</preview-effects>
+    <use-loader-layout>0</use-loader-layout>
+    <configuration-settings>
+        <prop name="Clear background">Yes</prop>
+        <prop name="Enable WebGL">On</prop>
+        <prop name="Fullscreen in browser">Letterbox scale</prop>
+        <prop name="Fullscreen scaling">High quality</prop>
+        <prop name="Loader style">Progress bar &amp; logo</prop>
+        <prop name="Orientations">Portrait</prop>
+        <prop name="Pause on unfocus">No</prop>
+        <prop name="Physics engine">Box2D asm.js</prop>
+        <prop name="Preview browser">NW.js</prop>
+        <prop name="Sampling">Linear</prop>
+        <prop name="Use high-DPI display">Yes</prop>
+    </configuration-settings>
+    <object-folder>
+        <object-type name="PlayerStatus" sid="529576791755774">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Flash" sid="546086808356938">
+                    <behavior id="Flash" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="14" loop="1" name="Idle" pingpong="0" repeatcount="1" repeatto="0" sid="603054782327437" speed="20">
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_00.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_01.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_02.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_03.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_04.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_05.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_06.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_07.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_08.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_09.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_10.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_11.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_12.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.980198" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Idle\skeleton-Idle_13.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="14" loop="1" name="Run" pingpong="0" repeatcount="1" repeatto="0" sid="988029776472166" speed="25">
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_00.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_01.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_02.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_03.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_04.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_05.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_06.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_07.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_08.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_09.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_10.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_11.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_12.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.571429" hotspotY="0.981481" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Run\skeleton-Run_13.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="16" loop="0" name="Jump" pingpong="0" repeatcount="1" repeatto="0" sid="204718381433447" speed="25">
+                    <frame duration="1" hotspotX="0.492537" hotspotY="0.960396" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_0.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_1.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_2.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_3.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_4.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_5.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.962264">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Fall" pingpong="0" repeatcount="1" repeatto="0" sid="986229795513401" speed="5">
+                    <frame duration="1" hotspotX="0.492754" hotspotY="0.943396" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Jump\skeleton-Jump_4.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="14" loop="0" name="Slip" pingpong="0" repeatcount="1" repeatto="0" sid="282347795943261" speed="20">
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_00.png">
+                        <image-point name="Imagepoint 1" x="0.705357" y="0.48" />
+                        <collision-poly>
+                            <point x="0.366071" y="0.01" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.366071" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_01.png">
+                        <image-point name="Imagepoint 1" x="0.705357" y="0.48" />
+                        <collision-poly>
+                            <point x="0.441964" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.441964" y="0.99" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_02.png">
+                        <image-point name="Imagepoint 1" x="0.633929" y="0.52" />
+                        <collision-poly>
+                            <point x="0.379464" y="0.005" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.383929" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_03.png">
+                        <image-point name="Imagepoint 1" x="0.607143" y="0.54" />
+                        <collision-poly>
+                            <point x="0.334821" y="0.14" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.40625" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_04.png">
+                        <image-point name="Imagepoint 1" x="0.553571" y="0.66" />
+                        <collision-poly>
+                            <point x="0.21875" y="0.21" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.508929" y="0.99" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_05.png">
+                        <image-point name="Imagepoint 1" x="0.517857" y="0.69" />
+                        <collision-poly>
+                            <point x="0.09375" y="0.245" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.446429" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_06.png">
+                        <image-point name="Imagepoint 1" x="0.491071" y="0.74" />
+                        <collision-poly>
+                            <point x="0.0625" y="0.37" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.383929" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_07.png">
+                        <image-point name="Imagepoint 1" x="0.482143" y="0.76" />
+                        <collision-poly>
+                            <point x="0" y="0.455" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.410714" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_08.png">
+                        <image-point name="Imagepoint 1" x="0.464286" y="0.77" />
+                        <collision-poly>
+                            <point x="0" y="0.415" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0.111607" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_09.png">
+                        <image-point name="Imagepoint 1" x="0.5" y="0.8" />
+                        <collision-poly>
+                            <point x="0" y="0.42" />
+                            <point x="0.791964" y="0.415" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_10.png">
+                        <image-point name="Imagepoint 1" x="0.482143" y="0.81" />
+                        <collision-poly>
+                            <point x="0" y="0.44" />
+                            <point x="0.7875" y="0.44" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_11.png">
+                        <image-point name="Imagepoint 1" x="0.473214" y="0.82" />
+                        <collision-poly>
+                            <point x="0" y="0.46" />
+                            <point x="0.783035" y="0.45" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_12.png">
+                        <image-point name="Imagepoint 1" x="0.491071" y="0.81" />
+                        <collision-poly>
+                            <point x="0" y="0.485" />
+                            <point x="0.765178" y="0.43" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.6875" hotspotY="0.93" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Slip\skeleton-Slip_13.png">
+                        <image-point name="Imagepoint 1" x="0.482143" y="0.79" />
+                        <collision-poly>
+                            <point x="0" y="0.5" />
+                            <point x="0.7875" y="0.49" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="17" loop="0" name="Stand" pingpong="0" repeatcount="1" repeatto="0" sid="977963336168559" speed="20">
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_00.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_01.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_02.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_03.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_04.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_05.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_06.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_07.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_08.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_09.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_10.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_11.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_12.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_13.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_14.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_15.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.603175" hotspotY="0.97" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Character\Standup\skeleton-Standup_16.png">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.778571" y="0" />
+                            <point x="0.792857" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Ground" sid="134320501645121">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Flat" pingpong="0" repeatcount="1" repeatto="0" sid="803489605201598" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Ground.png">
+                        <image-point name="Imagepoint 1" x="0.777083" y="-0.23622" />
+                        <image-point name="Imagepoint 2" x="0.208333" y="-0.232283" />
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Hole" pingpong="0" repeatcount="1" repeatto="0" sid="512619495830248" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Ground_2.png">
+                        <image-point name="Spawn" x="0.645833" y="-0.23622" />
+                        <image-point name="Imagepoint 1" x="0.308333" y="-0.232283" />
+                        <image-point name="Pirana" x="0.477083" y="1.22047" />
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="0.366734" y="0" />
+                            <point x="0.366716" y="1" />
+                            <point x="0.588109" y="1" />
+                            <point x="0.588108" y="0" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Bighole" pingpong="0" repeatcount="1" repeatto="0" sid="732647006944121" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Ground_3.png">
+                        <image-point name="Spawn" x="0.74375" y="-0.230469" />
+                        <image-point name="Imagepoint 1" x="0.24375" y="-0.226563" />
+                        <collision-poly>
+                            <point x="0" y="0.00390625" />
+                            <point x="0.299236" y="0" />
+                            <point x="0.299228" y="1" />
+                            <point x="0.696558" y="1" />
+                            <point x="0.696039" y="0" />
+                            <point x="1" y="0.00390625" />
+                            <point x="1" y="0.996094" />
+                            <point x="0" y="0.996094" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Playercontroller" sid="789927246001643">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Platform" sid="132070020728071">
+                    <behavior id="Platform" />
+                </behavior-type>
+                <behavior-type name="BoundToLayout" sid="364537697320070">
+                    <behavior id="bound" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="617391508703868" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.97">
+                        <collision-poly>
+                            <point x="0.03" y="0.165" />
+                            <point x="0.5" y="0" />
+                            <point x="0.965" y="0.13" />
+                            <point x="0.98" y="0.8875" />
+                            <point x="0.5" y="1" />
+                            <point x="0.05" y="0.88" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Keyboard" sid="945570014268811">
+            <plugin id="Keyboard" />
+        </object-type>
+        <object-type name="moveF" sid="278556568195236">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="563350004709787" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="GroundCollision" sid="804415128489202">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="419812300079843">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="211542246573348" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="mountain" sid="968261073933099">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="560321070046216" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Mountain.png">
+                        <collision-poly>
+                            <point x="0.160417" y="0.509009" />
+                            <point x="0.525" y="0.0045045" />
+                            <point x="0.902083" y="0.481982" />
+                            <point x="0.9125" y="0.5" />
+                            <point x="1" y="0.734234" />
+                            <point x="0.525" y="0.995495" />
+                            <point x="0" y="0.842342" />
+                            <point x="0.166667" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Platform1" sid="987997782902028">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="690840991872696" speed="5">
+                    <frame duration="1" hotspotX="0.504274" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Platform.png">
+                        <collision-poly>
+                            <point x="0.0619658" y="0" />
+                            <point x="0.931624" y="0.00833333" />
+                            <point x="0.931624" y="1" />
+                            <point x="0.0619658" y="0.9875" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PlatformCollision1" sid="814522572798014">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="657305746274396">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="982654888061453" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PlatformCollision2" sid="733297869877326">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="436508222534839">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="700030973407195" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PlatformCollision3" sid="930493133546800">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="697146138860246">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="314260015781060" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Platform2" sid="391078370202850">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="579746003166812" speed="5">
+                    <frame duration="1" hotspotX="0.504274" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Platform.png">
+                        <collision-poly>
+                            <point x="0.0576923" y="0" />
+                            <point x="0.925214" y="0" />
+                            <point x="0.923077" y="1" />
+                            <point x="0.0619658" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Platform3" sid="368964511203724">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="159060931527658" speed="5">
+                    <frame duration="1" hotspotX="0.504274" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Platform.png">
+                        <collision-poly>
+                            <point x="0.0619658" y="0" />
+                            <point x="0.92735" y="0" />
+                            <point x="0.92735" y="1" />
+                            <point x="0.0598291" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Destroyer" sid="218374366906757">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="821483331815727" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PlatformSpawner1" sid="981824395845138">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="468274645920382" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PlatformSpawner2" sid="220491636657325">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="279140014008031" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PlatformSpawner3" sid="963600339700878">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="155639946218380" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sewer" sid="614861259113982">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="294168732721199" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Sewer.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Fish" sid="438622413059668">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="EaseTweenMod" sid="912423837154552">
+                    <behavior id="rex_lunarray_Tween_mod" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="2" loop="1" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="335774737560951" speed="10">
+                    <frame duration="1" hotspotX="0.493976" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fish\Fish_01.png">
+                        <collision-poly>
+                            <point x="0.904762" y="0.85" />
+                            <point x="0.507937" y="0.65" />
+                            <point x="0.333333" y="0.475" />
+                            <point x="0.015873" y="0.5" />
+                            <point x="0.063492" y="0.1" />
+                            <point x="0.507937" y="0.025" />
+                            <point x="0.920635" y="0.125" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.506024" hotspotY="0.49" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fish\Fish_02.png">
+                        <collision-poly>
+                            <point x="0.903226" y="0.860465" />
+                            <point x="0.5" y="0.930233" />
+                            <point x="0.33871" y="0.511628" />
+                            <point x="0.112903" y="0.511628" />
+                            <point x="0.129032" y="0.186047" />
+                            <point x="0.5" y="0.0930232" />
+                            <point x="0.83871" y="0.232558" />
+                            <point x="0.951613" y="0.511628" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sewerover" sid="320781094499212">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="313370945195545" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.477012" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Sewerover.png">
+                        <collision-poly>
+                            <point x="0.00207469" y="0" />
+                            <point x="0.997925" y="0" />
+                            <point x="1" y="0.0775862" />
+                            <point x="0.00207469" y="0.0804598" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Splash" sid="727297434774796">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="7" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="541283611829242" speed="15">
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.95" />
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.95" />
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.95" />
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.95" />
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.95" />
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.95" />
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="HUD" sid="405609818022756">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="154971806776503" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\HUD.png">
+                        <collision-poly>
+                            <point x="0" y="0.78" />
+                            <point x="1" y="0.48" />
+                            <point x="1" y="0.52" />
+                            <point x="0" y="0.22" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Life" sid="650003690159146">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Flash" sid="894253009558495">
+                    <behavior id="Flash" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="415726424645556" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.533333" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Life.png">
+                        <collision-poly>
+                            <point x="0.0555556" y="0.0666667" />
+                            <point x="0.5" y="0.133333" />
+                            <point x="0.944444" y="0.0666667" />
+                            <point x="0.944444" y="0.466667" />
+                            <point x="0.777778" y="0.733333" />
+                            <point x="0.5" y="1" />
+                            <point x="0.222222" y="0.733333" />
+                            <point x="0.0555556" y="0.466667" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Camera" sid="133696672432393">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="ScrollTo" sid="786381323361807">
+                    <behavior id="scrollto" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="473446922767542" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Lifebar" sid="140285362589292">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Flash" sid="421673453903847">
+                    <behavior id="Flash" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="709378035567714" speed="5">
+                    <frame duration="1" hotspotX="0" hotspotY="0.533333" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Pipe" sid="303473234832351">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Pin" sid="371191490863715">
+                    <behavior id="Pin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Brown" pingpong="0" repeatcount="1" repeatto="0" sid="642908876443053" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Pipe_01.png">
+                        <image-point name="Imagepoint 1" x="0.5" y="0.06" />
+                        <collision-poly>
+                            <point x="0.208333" y="0" />
+                            <point x="0.816667" y="0" />
+                            <point x="0.8375" y="1" />
+                            <point x="0.1875" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Red" pingpong="0" repeatcount="1" repeatto="0" sid="330734043200484" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1">
+                        <image-point name="Imagepoint 1" x="0.5" y="0.06" />
+                        <collision-poly>
+                            <point x="0.208333" y="0" />
+                            <point x="0.816667" y="0" />
+                            <point x="0.8375" y="1" />
+                            <point x="0.1875" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Pipspawner" sid="552250931581246">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="839769188616751" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PoopSpawner" sid="544745127861834">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="109572093891889" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Fart" sid="825780454836051">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="11" loop="0" name="Fart" pingpong="0" repeatcount="1" repeatto="0" sid="550128007042197" speed="15">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart01.png">
+                        <collision-poly>
+                            <point x="0.254464" y="0.505952" />
+                            <point x="0.799107" y="0.422619" />
+                            <point x="0.8125" y="1" />
+                            <point x="0.236607" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.517241" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart02.png">
+                        <collision-poly>
+                            <point x="0.103448" y="0.0665322" />
+                            <point x="0.831896" y="0.0725807" />
+                            <point x="0.672414" y="1" />
+                            <point x="0.375" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.513514" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart03.png">
+                        <collision-poly>
+                            <point x="0.0945946" y="0.120968" />
+                            <point x="0.824324" y="0.0967742" />
+                            <point x="0.64527" y="1" />
+                            <point x="0.425676" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart04.png">
+                        <collision-poly>
+                            <point x="0.127976" y="0.152174" />
+                            <point x="0.824405" y="0.126812" />
+                            <point x="0.645834" y="1" />
+                            <point x="0.389881" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart05.png">
+                        <collision-poly>
+                            <point x="0.159091" y="0.126812" />
+                            <point x="0.755682" y="0.103261" />
+                            <point x="0.599432" y="1" />
+                            <point x="0.383523" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart06.png">
+                        <collision-poly>
+                            <point x="0.210938" y="0.175373" />
+                            <point x="0.90625" y="0.18097" />
+                            <point x="0.666667" y="1" />
+                            <point x="0.458333" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart07.png">
+                        <collision-poly>
+                            <point x="0.280093" y="0.304105" />
+                            <point x="0.821759" y="0.244403" />
+                            <point x="0.608796" y="1" />
+                            <point x="0.488426" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.529412" hotspotY="1.07692" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart08.png">
+                        <collision-poly>
+                            <point x="0.22549" y="0.394231" />
+                            <point x="0.752451" y="0.328847" />
+                            <point x="0.622549" y="1" />
+                            <point x="0.522059" y="0.998077" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.518519" hotspotY="1.66667" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart09.png">
+                        <collision-poly>
+                            <point x="0.516204" y="1" />
+                            <point x="0.516204" y="1" />
+                            <point x="0.511574" y="1" />
+                            <point x="0.513889" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.528302" hotspotY="1.66667" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Fart\Fart10.png">
+                        <collision-poly>
+                            <point x="0.502359" y="1" />
+                            <point x="0.497641" y="1" />
+                            <point x="0.504717" y="0.997024" />
+                            <point x="0.502359" y="1" />
+                            <point x="0.5" y="1" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.509434" hotspotY="0.5">
+                        <collision-poly>
+                            <point x="0.485849" y="0.994048" />
+                            <point x="0.490566" y="1" />
+                            <point x="0.488208" y="0.988095" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Poop" sid="978505918782438">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="EaseTweenMod" sid="703036519626527">
+                    <behavior id="rex_lunarray_Tween_mod" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="2" loop="1" name="Walk" pingpong="0" repeatcount="1" repeatto="0" sid="412859071328377" speed="4">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Poop.png">
+                        <collision-poly>
+                            <point x="0.269231" y="0.291667" />
+                            <point x="0.5" y="0" />
+                            <point x="1" y="0.713542" />
+                            <point x="0.923077" y="0.916667" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0769231" y="0.916667" />
+                            <point x="0.00480769" y="0.671875" />
+                        </collision-poly>
+                    </frame>
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Poop.png">
+                        <collision-poly>
+                            <point x="0.269231" y="0.291667" />
+                            <point x="0.5" y="0" />
+                            <point x="1" y="0.713542" />
+                            <point x="0.923077" y="0.916667" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0769231" y="0.916667" />
+                            <point x="0.00480769" y="0.671875" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Dead" pingpong="0" repeatcount="1" repeatto="0" sid="321236964931321" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\deadPoop.png">
+                        <collision-poly>
+                            <point x="0.05" y="0.428571" />
+                            <point x="0.5" y="0" />
+                            <point x="0.933333" y="0.571429" />
+                            <point x="0.9" y="0.428571" />
+                            <point x="0.983333" y="0.857143" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0166667" y="0.857143" />
+                            <point x="0.0333333" y="0.428571" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Fartcoin" sid="560011318704999">
+            <plugin id="Sprite" />
+            <instance-variables>
+                <instance-variable name="Coin" sid="885252018238162" type="number" />
+            </instance-variables>
+            <behaviors>
+                <behavior-type name="Solid" sid="474749042275797">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="262986544605407" speed="5">
+                    <frame duration="1" hotspotX="0.518519" hotspotY="0.518519" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\image 316.png">
+                        <collision-poly>
+                            <point x="0.150943" y="0.150943" />
+                            <point x="0.490566" y="0" />
+                            <point x="0.849057" y="0.150943" />
+                            <point x="1" y="0.490566" />
+                            <point x="0.924528" y="0.712264" />
+                            <point x="0.514151" y="0.726415" />
+                            <point x="0.0990566" y="0.745283" />
+                            <point x="0" y="0.490566" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Fartcoin2" sid="198896984428601">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="EaseTweenMod" sid="139358289002142">
+                    <behavior id="rex_lunarray_Tween_mod" />
+                </behavior-type>
+                <behavior-type name="EaseTweenMod2" sid="784464698841136">
+                    <behavior id="rex_lunarray_Tween_mod" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="656316764783046" speed="5">
+                    <frame duration="1" hotspotX="0.518519" hotspotY="0.518519" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\image 316.png">
+                        <collision-poly>
+                            <point x="0.149038" y="0.149038" />
+                            <point x="0.5" y="0.0144231" />
+                            <point x="0.836538" y="0.163462" />
+                            <point x="0.966346" y="0.5" />
+                            <point x="0.826923" y="0.826923" />
+                            <point x="0.5" y="0.975962" />
+                            <point x="0.153846" y="0.846154" />
+                            <point x="0.00480769" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Coinspawner" sid="758990795380650">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="414944680334203" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Particles" sid="695541144740208">
+            <plugin id="Particles" />
+            <texture />
+        </object-type>
+        <object-type name="Clouds" sid="738654895598888">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Wrap" sid="444813561465071">
+                    <behavior id="wrap" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="967722121619915" speed="5">
+                    <frame duration="1" hotspotX="0.525547" hotspotY="0.483333" original-source="G:\Downloads\image-Photoroom (40) 8.png">
+                        <collision-poly>
+                            <point x="0.200628" y="0.323901" />
+                            <point x="0.524741" y="0.0972527" />
+                            <point x="0.795642" y="0.440659" />
+                            <point x="0.800479" y="0.475" />
+                            <point x="0.971405" y="0.883654" />
+                            <point x="0.524741" y="0.959203" />
+                            <point x="0.0603399" y="0.924863" />
+                            <point x="0.11839" y="0.475" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Animation2" pingpong="0" repeatcount="1" repeatto="0" sid="382993225940106" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.506667" original-source="G:\Downloads\image-Photoroom (40) 7.png">
+                        <collision-poly>
+                            <point x="0.206897" y="0.473684" />
+                            <point x="0.499361" y="0.0555556" />
+                            <point x="0.808429" y="0.438596" />
+                            <point x="0.90166" y="0.5" />
+                            <point x="0.897829" y="0.766082" />
+                            <point x="0" y="1" />
+                            <point x="0.11622" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Commode" sid="270173538971356">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Bullet" sid="774303877559385">
+                    <behavior id="Bullet" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="2" loop="1" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="830678682063547" speed="10">
+                    <frame duration="1" hotspotX="0.503185" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Comode01.png">
+                        <image-point name="Imagepoint 1" x="0.305732" y="0.989474" />
+                    </frame>
+                    <frame duration="1" hotspotX="0.503185" hotspotY="1" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Comode02.png">
+                        <image-point name="Imagepoint 1" x="0.292994" y="1.00526" />
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Shit" sid="326185652423041">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="EaseTweenMod" sid="835018683381990">
+                    <behavior id="rex_lunarray_Tween_mod" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="792430512625335" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Poop.png">
+                        <collision-poly>
+                            <point x="0.25" y="0.264706" />
+                            <point x="0.5" y="0" />
+                            <point x="0.722222" y="0.294118" />
+                            <point x="0.861111" y="0.5" />
+                            <point x="0.916667" y="0.911765" />
+                            <point x="0.5" y="1" />
+                            <point x="0.0833333" y="0.911765" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="WTFFlag" sid="933135416654182">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Pin" sid="491688046271470">
+                    <behavior id="Pin" />
+                </behavior-type>
+            </behaviors>
+            <effects>
+                <effect-type name="WaterBackground">
+                    <effect id="waterbg" />
+                </effect-type>
+            </effects>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="599606790022467" speed="5">
+                    <frame duration="1" hotspotX="0" hotspotY="0.52" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Group 1012.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Points" sid="830232991013278">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="536676741847581" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\image 316.png">
+                        <collision-poly>
+                            <point x="0.154255" y="0.154255" />
+                            <point x="0.5" y="0.0106383" />
+                            <point x="0.845745" y="0.154255" />
+                            <point x="0.989362" y="0.5" />
+                            <point x="0.845745" y="0.845745" />
+                            <point x="0.5" y="0.994681" />
+                            <point x="0.154255" y="0.845745" />
+                            <point x="0.0106383" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="pointsspawner" sid="342073264546947">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="881490828941942" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="goLeft" sid="923871949267023">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Up" pingpong="0" repeatcount="1" repeatto="0" sid="620184394245259" speed="5">
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.505" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Left.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="Down" pingpong="0" repeatcount="1" repeatto="0" sid="442663391583657" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\LeftDown.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="goRight" sid="906711422615116">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Up" pingpong="0" repeatcount="1" repeatto="0" sid="200422745569746" speed="5">
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.505" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Right.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="Down" pingpong="0" repeatcount="1" repeatto="0" sid="900834235470899" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\RightDown.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Jump" sid="784721462461428">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Up" pingpong="0" repeatcount="1" repeatto="0" sid="128050109821894" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Jump.png" />
+                </animation>
+                <animation framecount="1" loop="0" name="Down" pingpong="0" repeatcount="1" repeatto="0" sid="891266187475880" speed="5">
+                    <frame duration="1" hotspotX="0.51" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\JumpDown.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Touch" sid="230872770593689">
+            <plugin id="Touch" />
+        </object-type>
+        <object-type name="Sprite" sid="772581675124319">
+            <plugin id="Sprite" />
+            <effects>
+                <effect-type name="Overlay">
+                    <effect id="overlay" />
+                </effect-type>
+            </effects>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="826567816982512" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="PipeCollision" sid="246736709803605">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="599911082719990">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="528901026533600" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Solidpipe" sid="321731928398414">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="836786920139408">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="561619693732089" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="1" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Damagehit" sid="952332865375492">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Pin" sid="456496251247137">
+                    <behavior id="Pin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Right" pingpong="0" repeatcount="1" repeatto="0" sid="121714182526061" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5">
+                        <collision-poly>
+                            <point x="0" y="0.22" />
+                            <point x="1" y="0" />
+                            <point x="1" y="1" />
+                            <point x="0" y="0.7625" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Left" pingpong="0" repeatcount="1" repeatto="0" sid="371661446993907" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5">
+                        <collision-poly>
+                            <point x="0" y="0" />
+                            <point x="1" y="0.23" />
+                            <point x="1" y="0.7975" />
+                            <point x="0" y="1" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Audio" sid="882937487129227">
+            <plugin id="Audio" />
+        </object-type>
+        <object-type name="Sprite2" sid="107357935273570">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="168230012430708" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Sky.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Score" sid="550130347437694">
+            <plugin id="Spritefont2" />
+            <instance-variables>
+                <instance-variable name="Score" sid="795682897246767" type="number" />
+            </instance-variables>
+            <texture original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\LuckiestGuy_27x32.png" />
+        </object-type>
+        <object-type name="LogoPNG" sid="629229611810881">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="793439134754187" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.505263" original-source="E:\Ongoing Projects\Lalla\Logo PNG 2.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="WTFCoin" sid="791506099339727">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Sine" sid="598353801107316">
+                    <behavior id="Sin" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="935695499801263" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.507692" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\$WTF gold coin 3.png">
+                        <collision-poly>
+                            <point x="0.159091" y="0.175824" />
+                            <point x="0.488636" y="0.032967" />
+                            <point x="0.818182" y="0.175824" />
+                            <point x="0.965909" y="0.494505" />
+                            <point x="0.840909" y="0.835165" />
+                            <point x="0.488636" y="0.967033" />
+                            <point x="0.159091" y="0.813187" />
+                            <point x="0.0227273" y="0.494505" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Info" sid="160314106468696">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Info" pingpong="0" repeatcount="1" repeatto="0" sid="439251510027598" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Info.png">
+                        <collision-poly>
+                            <point x="0.0598007" y="0.0629371" />
+                            <point x="0.5" y="0.0192308" />
+                            <point x="0.953488" y="0.048951" />
+                            <point x="0.983389" y="0.5" />
+                            <point x="0.953488" y="0.951049" />
+                            <point x="0.5" y="0.980769" />
+                            <point x="0.0598007" y="0.937063" />
+                            <point x="0.0415282" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+                <animation framecount="1" loop="0" name="Gameover" pingpong="0" repeatcount="1" repeatto="0" sid="678206156110171" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\Gameover.png">
+                        <collision-poly>
+                            <point x="0.0351563" y="0.039823" />
+                            <point x="0.5" y="0.0121681" />
+                            <point x="0.963867" y="0.0409292" />
+                            <point x="0.995117" y="0.5" />
+                            <point x="0.964844" y="0.960177" />
+                            <point x="0.5" y="0.990044" />
+                            <point x="0.0341797" y="0.961283" />
+                            <point x="0.00292969" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Text" sid="707720212223096">
+            <plugin id="Text" />
+        </object-type>
+        <object-type name="Scoreboard" sid="822914600234827">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="465003528650776" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="G:\Downloads\Group 1015.png">
+                        <collision-poly>
+                            <point x="0.0731707" y="0.0939948" />
+                            <point x="0.5" y="0.0391645" />
+                            <point x="0.920732" y="0.101828" />
+                            <point x="0.965447" y="0.498695" />
+                            <point x="0.932927" y="0.913838" />
+                            <point x="0.5" y="0.976501" />
+                            <point x="0.0711382" y="0.908616" />
+                            <point x="0.0325203" y="0.498695" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Group2" sid="742944868925318">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="294502696627076" speed="5">
+                    <frame duration="1" hotspotX="0.500717" hotspotY="0.503937" original-source="G:\Downloads\Group 1023.png">
+                        <collision-poly>
+                            <point x="0.0639659" y="0.23622" />
+                            <point x="0.498934" y="0.181102" />
+                            <point x="0.933902" y="0.244094" />
+                            <point x="0.96162" y="0.496063" />
+                            <point x="0.948827" y="0.811024" />
+                            <point x="0.498934" y="0.905512" />
+                            <point x="0.0490405" y="0.818898" />
+                            <point x="0.0319829" y="0.496063" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Lifeline" sid="859977416735328">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Flash" sid="701951806078070">
+                    <behavior id="Flash" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="304605832631178" speed="5">
+                    <frame duration="1" hotspotX="0" hotspotY="0.509434" original-source="G:\Downloads\Rectangle 1241.png">
+                        <collision-poly>
+                            <point x="0.0196721" y="0.113208" />
+                            <point x="0.498361" y="0" />
+                            <point x="0.980328" y="0.113208" />
+                            <point x="1" y="0.490566" />
+                            <point x="0.980328" y="0.886792" />
+                            <point x="0.498361" y="1" />
+                            <point x="0.0196721" y="0.886792" />
+                            <point x="0" y="0.490566" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Back" sid="844701137110883">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="866282866764601" speed="5">
+                    <frame duration="1" hotspotX="0.501639" hotspotY="0.509434" original-source="G:\Downloads\Back.png" />
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Score2" sid="139094910246444">
+            <plugin id="Spritefont2" />
+            <instance-variables>
+                <instance-variable name="Score" sid="789987867143883" type="number" />
+            </instance-variables>
+            <texture original-source="E:\Ongoing Projects\Lalla\FartCoin\Sprites\LuckiestGuy_27x32.png" />
+        </object-type>
+        <object-type name="Browser" sid="393728295206492">
+            <plugin id="Browser" />
+        </object-type>
+    </object-folder>
+    <families>
+        <family name="Grounditems" plugin-id="Sprite" sid="584693199705600">
+            <members>
+                <member>Fart</member>
+                <member>Fartcoin</member>
+                <member>Fartcoin2</member>
+                <member>Fish</member>
+                <member>Ground</member>
+                <member>Platform1</member>
+                <member>Platform2</member>
+                <member>Platform3</member>
+                <member>Points</member>
+                <member>Poop</member>
+                <member>Shit</member>
+                <member>Solidpipe</member>
+                <member>Splash</member>
+            </members>
+        </family>
+        <family name="Platforms" plugin-id="Sprite" sid="889954505681945">
+            <members>
+                <member>Platform1</member>
+                <member>Platform2</member>
+                <member>Platform3</member>
+            </members>
+        </family>
+    </families>
+    <layout-folder>
+        <layout>Layout 1.xml</layout>
+    </layout-folder>
+    <event-folder>
+        <event-sheet>Event sheet 1.xml</event-sheet>
+    </event-folder>
+    <global-instances>
+        <global-instance type="Keyboard" uid="3" />
+        <global-instance type="Touch" uid="55">
+            <properties>
+                <use-mouse-input>Yes</use-mouse-input>
+            </properties>
+        </global-instance>
+        <global-instance type="Audio" uid="61">
+            <properties>
+                <timescale-audio>Off</timescale-audio>
+                <saveload>All</saveload>
+                <play-in-background>No</play-in-background>
+                <positioned-audio></positioned-audio>
+                <panning-model>HRTF</panning-model>
+                <distance-model>Inverse</distance-model>
+                <listener-z-height>600</listener-z-height>
+                <reference-distance>600</reference-distance>
+                <maximum-distance>10000</maximum-distance>
+                <roll-off-factor>1</roll-off-factor>
+            </properties>
+        </global-instance>
+        <global-instance type="Browser" uid="71" />
+    </global-instances>
+    <sounds-folder>
+        <file name="Fish Bites.ogg" />
+        <file name="Poop_Hit.ogg" />
+        <file name="Poop_Squeeze.ogg" />
+        <file name="Poop_Walk.ogg" />
+        <file name="Water.ogg" />
+        <file name="Fart.ogg" />
+        <file name="Bonus.ogg" />
+        <file name="Gameover.ogg" />
+        <file name="Hurt1.ogg" />
+        <file name="Hurt2.ogg" />
+        <file name="Jump.ogg" />
+        <file name="Pick.ogg" />
+        <file name="Player_Splash.ogg" />
+        <file name="Poop_Splash.ogg" />
+        <file name="Coin.ogg" />
+        <file name="Dead.ogg" />
+        <file name="Revive.ogg" />
+        <file name="Kick.ogg" />
+    </sounds-folder>
+    <music-folder>
+        <file name="BGMusic.ogg" />
+    </music-folder>
+    <files-folder>
+        <file-folder name="Icons">
+            <file name="icon-16.png" />
+            <file name="icon-32.png" />
+            <file name="icon-114.png" />
+            <file name="icon-128.png" />
+            <file name="icon-256.png" />
+            <file name="loading-logo.png" />
+        </file-folder>
+    </files-folder>
+</c2project>

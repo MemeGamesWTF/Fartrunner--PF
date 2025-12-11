@@ -1,0 +1,2049 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <variable constant="0" name="GameId" sid="664991615780783" static="0" type="text">d9145b86-e0dd-4466-9cfc-10b11b9e032f</variable>
+        <variable constant="0" name="Lifecoin" sid="956226206039854" static="0" type="number">0</variable>
+        <variable constant="0" name="Revive" sid="479157417625961" static="0" type="number">0</variable>
+        <variable constant="0" name="Hitsound" sid="602566399601023" static="0" type="number">0</variable>
+        <variable constant="0" name="FartID" sid="455033082929459" static="0" type="number">0</variable>
+        <variable constant="0" name="Points" sid="188772542614027" static="0" type="number">0</variable>
+        <variable constant="0" name="SpawnCoins" sid="556419054621409" static="0" type="number">0</variable>
+        <variable constant="0" name="Slip" sid="986408666556456" static="0" type="number">0</variable>
+        <variable constant="0" name="poopspawn" sid="309164107709790" static="0" type="number">0</variable>
+        <variable constant="0" name="Farted" sid="681042810145112" static="0" type="number">0</variable>
+        <variable constant="0" name="Fart" sid="942361903280281" static="0" type="number">0</variable>
+        <variable constant="0" name="Pipspawn" sid="242380117448381" static="0" type="number">0</variable>
+        <variable constant="0" name="Lifenumber" sid="853702968051017" static="0" type="number">27</variable>
+        <variable constant="0" name="fish" sid="246340211326689" static="0" type="number">0</variable>
+        <variable constant="0" name="platformSpawn" sid="463137531340537" static="0" type="number">0</variable>
+        <event-block sid="503919426814845">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="437217883282070" type="System" />
+            </conditions>
+            <actions>
+                <action behavior="Pin" id="0" name="Pin to object" sid="314689548933904" type="WTFFlag">
+                    <param id="0" name="Pin to">Commode</param>
+                    <param id="1" name="Mode">1</param>
+                </action>
+                <action behavior="Pin" id="0" name="Pin to object" sid="203349964382696" type="Damagehit">
+                    <param id="0" name="Pin to">Playercontroller</param>
+                    <param id="1" name="Mode">1</param>
+                </action>
+                <action id="0" name="Play" sid="290264935650906" type="Audio">
+                    <param id="0" name="Audio file">BGMusic</param>
+                    <param id="2" name="Loop">1</param>
+                    <param id="3" name="Volume">-10</param>
+                    <param id="1" name="Tag (optional)">&quot;BGM&quot;</param>
+                </action>
+                <action id="-9" name="Set value" sid="608913338551819" type="System">
+                    <param id="0" name="Variable">Fart</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="136227554930997" type="System">
+                    <param id="0" name="Variable">Farted</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="998144386976663" type="System">
+                    <param id="0" name="Variable">FartID</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="383483656151598" type="System">
+                    <param id="0" name="Variable">fish</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="783119932075463" type="System">
+                    <param id="0" name="Variable">Hitsound</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="601121105739567" type="System">
+                    <param id="0" name="Variable">Pipspawn</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="621773641755640" type="System">
+                    <param id="0" name="Variable">platformSpawn</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="432269909054909" type="System">
+                    <param id="0" name="Variable">Points</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="408153046584001" type="System">
+                    <param id="0" name="Variable">poopspawn</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="658179765931117" type="System">
+                    <param id="0" name="Variable">SpawnCoins</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="516437268615643" type="System">
+                    <param id="0" name="Variable">Revive</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="476801249998260" type="System">
+                    <param id="0" name="Variable">Slip</param>
+                    <param id="1" name="Value">0</param>
+                </action>
+                <action id="-9" name="Set value" sid="331995589572266" type="System">
+                    <param id="0" name="Variable">Lifenumber</param>
+                    <param id="1" name="Value">27</param>
+                </action>
+                <action id="-13" name="Set time scale" sid="367412598502258" type="System">
+                    <param id="0" name="Time scale">0</param>
+                </action>
+                <action id="-1" name="Set X" sid="966219228062459" type="Lifeline">
+                    <param id="0" name="X">41</param>
+                </action>
+                <action id="4" name="Set animation" sid="780084289187439" type="Info">
+                    <param id="0" name="Animation">&quot;Info&quot;</param>
+                    <param id="1" name="From">1</param>
+                </action>
+                <action id="-4" name="Set layer visible" sid="148900739256756" type="System">
+                    <param id="0" name="Layer">&quot;Info&quot;</param>
+                    <param id="1" name="Visibility">1</param>
+                </action>
+                <action id="-15" name="Set visible" sid="575533672105966" type="Score2">
+                    <param id="0" name="Visibility">0</param>
+                </action>
+                <action id="17" name="Execute Javascript" sid="842932141940978" type="Browser">
+                    <param id="0" name="Javascript">&quot;console.log(&apos;Test1&apos;);&#x0D;&#x0A;&quot;</param>
+                </action>
+                <action id="17" name="Execute Javascript" sid="960433820663452" type="Browser">
+                    <param id="0" name="Javascript">&quot;window.ogp = new window.OpenGameSDK({ ui: { usePointsWidget: true, }});&#x0D;&#x0A;window.ogp.init({gameId: &apos;cc40ed19-3af6-495c-9ea6-b9462f0dbc34&apos;});&quot;</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="425733649397447">
+            <conditions>
+                <condition id="17" name="On tap object" sid="709951007783356" type="Touch">
+                    <param id="0" name="Object">Info</param>
+                </condition>
+                <condition id="2" name="Is playing" sid="775171852723625" type="Info">
+                    <param id="0" name="Animation">&quot;Info&quot;</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-4" name="Set layer visible" sid="761743131982832" type="System">
+                    <param id="0" name="Layer">&quot;Info&quot;</param>
+                    <param id="1" name="Visibility">0</param>
+                </action>
+                <action id="-13" name="Set time scale" sid="823104241327937" type="System">
+                    <param id="0" name="Time scale">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="569411559389226">
+            <conditions>
+                <condition id="17" name="On tap object" sid="255775990715823" type="Touch">
+                    <param id="0" name="Object">Info</param>
+                </condition>
+                <condition id="2" name="Is playing" sid="190622797213012" type="Info">
+                    <param id="0" name="Animation">&quot;Gameover&quot;</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-4" name="Set layer visible" sid="160124525138550" type="System">
+                    <param id="0" name="Layer">&quot;Info&quot;</param>
+                    <param id="1" name="Visibility">0</param>
+                </action>
+                <action id="-26" name="Restart layout" sid="868092046456950" type="System" />
+            </actions>
+        </event-block>
+        <event-group description="" sid="947121964050522" title="Player Movements">
+            <sub-events>
+                <event-block sid="471180573610442">
+                    <conditions>
+                        <condition id="-1" name="Every tick" sid="837686002954946" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-3" name="Set position" sid="662252154483351" type="PlayerStatus">
+                            <param id="0" name="X">lerp(self.X,Playercontroller.X,0.8)</param>
+                            <param id="1" name="Y">lerp(self.Y,Playercontroller.Y,0.8)</param>
+                        </action>
+                        <action id="0" name="Set text" sid="478853440490937" type="Score">
+                            <param id="0" name="Text">Self.Score</param>
+                        </action>
+                        <action id="0" name="Set text" sid="914226947675092" type="Text">
+                            <param id="0" name="Text">Lifenumber</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="675418736008739">
+                    <conditions>
+                        <condition id="2" inverted="1" name="Is in touch" sid="481602708922145" type="Touch" />
+                    </conditions>
+                    <actions>
+                        <action id="4" name="Set animation" sid="518198325074450" type="goLeft">
+                            <param id="0" name="Animation">&quot;Up&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                        <action id="4" name="Set animation" sid="547905847963344" type="goRight">
+                            <param id="0" name="Animation">&quot;Up&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                        <action id="4" name="Set animation" sid="820447463924275" type="Jump">
+                            <param id="0" name="Animation">&quot;Up&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-group description="" sid="182430484724191" title="Animations">
+                    <sub-events>
+                        <event-block sid="521893283938003">
+                            <conditions>
+                                <condition id="-1" name="Compare X" sid="415441837365329" type="Lifeline">
+                                    <param id="0" name="Comparison">4</param>
+                                    <param id="1" name="X co-ordinate">-60</param>
+                                </condition>
+                            </conditions>
+                            <actions />
+                            <sub-events>
+                                <event-block sid="169179841129572">
+                                    <conditions>
+                                        <condition behavior="Platform" id="0" name="Is moving" sid="113703093298711" type="Playercontroller" />
+                                        <condition behavior="Platform" id="3" inverted="1" name="Is jumping" sid="789061489126462" type="Playercontroller" />
+                                    </conditions>
+                                    <actions>
+                                        <action id="4" name="Set animation" sid="166530062839502" type="PlayerStatus">
+                                            <param id="0" name="Animation">&quot;Run&quot;</param>
+                                            <param id="1" name="From">1</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                                <event-block sid="833311650800132">
+                                    <conditions>
+                                        <condition behavior="Platform" id="0" inverted="1" name="Is moving" sid="353718230929009" type="Playercontroller" />
+                                    </conditions>
+                                    <actions>
+                                        <action id="4" name="Set animation" sid="476286456564724" type="PlayerStatus">
+                                            <param id="0" name="Animation">&quot;Idle&quot;</param>
+                                            <param id="1" name="From">1</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                                <event-block sid="530615765245534">
+                                    <conditions>
+                                        <condition behavior="Platform" id="3" name="Is jumping" sid="796605059391974" type="Playercontroller" />
+                                        <condition id="-4" name="Trigger once while true" sid="655743548586203" type="System" />
+                                    </conditions>
+                                    <actions>
+                                        <action id="4" name="Set animation" sid="421943885430678" type="PlayerStatus">
+                                            <param id="0" name="Animation">&quot;Jump&quot;</param>
+                                            <param id="1" name="From">1</param>
+                                        </action>
+                                        <action id="0" name="Play" sid="426037305866435" type="Audio">
+                                            <param id="0" name="Audio file">Jump</param>
+                                            <param id="2" name="Loop">0</param>
+                                            <param id="3" name="Volume">0</param>
+                                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                                <event-block sid="673838668053098">
+                                    <conditions>
+                                        <condition behavior="Platform" id="4" name="Is falling" sid="492324272866023" type="Playercontroller" />
+                                    </conditions>
+                                    <actions>
+                                        <action id="4" name="Set animation" sid="535088330752712" type="PlayerStatus">
+                                            <param id="0" name="Animation">&quot;Fall&quot;</param>
+                                            <param id="1" name="From">1</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                            </sub-events>
+                        </event-block>
+                        <event-block sid="684822277918187">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="349968764684977" type="System">
+                                    <param id="0" name="Variable">Slip</param>
+                                    <param id="1" name="Comparison">0</param>
+                                    <param id="2" name="Value">1</param>
+                                </condition>
+                                <condition id="-4" name="Trigger once while true" sid="534081034486303" type="System" />
+                            </conditions>
+                            <actions>
+                                <action id="4" name="Set animation" sid="405482337649973" type="PlayerStatus">
+                                    <param id="0" name="Animation">&quot;Slip&quot;</param>
+                                    <param id="1" name="From">1</param>
+                                </action>
+                                <action id="0" name="Play" sid="694067233912907" type="Audio">
+                                    <param id="0" name="Audio file">Dead</param>
+                                    <param id="2" name="Loop">0</param>
+                                    <param id="3" name="Volume">0</param>
+                                    <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-group>
+                <event-block sid="112435150440859">
+                    <conditions>
+                        <condition id="-1" name="Compare X" sid="232234285464588" type="Lifeline">
+                            <param id="0" name="Comparison">4</param>
+                            <param id="1" name="X co-ordinate">-60</param>
+                        </condition>
+                    </conditions>
+                    <actions />
+                    <sub-events>
+                        <event-block any="1" sid="512646884241926">
+                            <conditions>
+                                <condition id="2" name="Key is down" sid="650319904245520" type="Keyboard">
+                                    <param id="0" name="Key">37</param>
+                                </condition>
+                                <condition id="4" name="Is touching object" sid="135067048605767" type="Touch">
+                                    <param id="0" name="Object">goLeft</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="7" name="Set mirrored" sid="634560414699842" type="PlayerStatus">
+                                    <param id="0" name="State">0</param>
+                                </action>
+                                <action behavior="Platform" id="7" name="Simulate control" sid="953503792302527" type="Playercontroller">
+                                    <param id="0" name="Control">0</param>
+                                </action>
+                                <action id="4" name="Set animation" sid="823912998521985" type="goLeft">
+                                    <param id="0" name="Animation">&quot;Down&quot;</param>
+                                    <param id="1" name="From">1</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block any="1" sid="807708122179658">
+                            <conditions>
+                                <condition id="2" name="Key is down" sid="539509227234178" type="Keyboard">
+                                    <param id="0" name="Key">39</param>
+                                </condition>
+                                <condition id="4" name="Is touching object" sid="611316350623125" type="Touch">
+                                    <param id="0" name="Object">goRight</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="7" name="Set mirrored" sid="708794218878748" type="PlayerStatus">
+                                    <param id="0" name="State">1</param>
+                                </action>
+                                <action behavior="Platform" id="7" name="Simulate control" sid="511200872123674" type="Playercontroller">
+                                    <param id="0" name="Control">1</param>
+                                </action>
+                                <action id="4" name="Set animation" sid="872600700007267" type="goRight">
+                                    <param id="0" name="Animation">&quot;Down&quot;</param>
+                                    <param id="1" name="From">1</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block any="1" sid="576174036733219">
+                            <conditions>
+                                <condition id="2" name="Key is down" sid="587086979744882" type="Keyboard">
+                                    <param id="0" name="Key">38</param>
+                                </condition>
+                                <condition id="4" name="Is touching object" sid="689356071955599" type="Touch">
+                                    <param id="0" name="Object">Jump</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action behavior="Platform" id="7" name="Simulate control" sid="177762020609396" type="Playercontroller">
+                                    <param id="0" name="Control">2</param>
+                                </action>
+                                <action id="4" name="Set animation" sid="371492071187983" type="Jump">
+                                    <param id="0" name="Animation">&quot;Down&quot;</param>
+                                    <param id="1" name="From">1</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block any="1" sid="420195365655824">
+                            <conditions>
+                                <condition id="2" name="Key is down" sid="481076680135713" type="Keyboard">
+                                    <param id="0" name="Key">37</param>
+                                </condition>
+                                <condition id="4" name="Is touching object" sid="239799852694377" type="Touch">
+                                    <param id="0" name="Object">goLeft</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action behavior="Platform" id="1" name="Set max speed" sid="942256465351605" type="Playercontroller">
+                                    <param id="0" name="Max Speed">180</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block any="1" sid="420959171672439">
+                            <conditions>
+                                <condition id="2" name="Key is down" sid="386986855667004" type="Keyboard">
+                                    <param id="0" name="Key">39</param>
+                                </condition>
+                                <condition id="4" name="Is touching object" sid="848979977384571" type="Touch">
+                                    <param id="0" name="Object">goRight</param>
+                                </condition>
+                            </conditions>
+                            <actions />
+                            <sub-events>
+                                <event-block sid="902167759240847">
+                                    <conditions>
+                                        <condition id="1" name="Is overlapping another object" sid="287398829431737" type="Playercontroller">
+                                            <param id="0" name="Object">moveF</param>
+                                        </condition>
+                                    </conditions>
+                                    <actions>
+                                        <action id="-1" name="Set X" sid="512392473006116" type="Grounditems">
+                                            <param id="0" name="X">Grounditems.X - 3</param>
+                                        </action>
+                                        <action id="-1" name="Set X" sid="576212826772390" type="Pipe">
+                                            <param id="0" name="X">Pipe.X - 3</param>
+                                        </action>
+                                        <action id="-1" name="Set X" sid="287956450066716" type="WTFCoin">
+                                            <param id="0" name="X">WTFCoin.X - 3</param>
+                                        </action>
+                                        <action behavior="Platform" id="1" name="Set max speed" sid="168487553277948" type="Playercontroller">
+                                            <param id="0" name="Max Speed">0.0001</param>
+                                        </action>
+                                        <action id="-1" name="Set X" sid="507235257381439" type="mountain">
+                                            <param id="0" name="X">mountain.X - 0.3</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                                <event-block sid="292203916680594">
+                                    <conditions>
+                                        <condition id="1" name="Is overlapping another object" sid="476933265857462" type="PlayerStatus">
+                                            <param id="0" name="Object">moveF</param>
+                                        </condition>
+                                    </conditions>
+                                    <actions>
+                                        <action id="-1" name="Set X" sid="672612145771316" type="Playercontroller">
+                                            <param id="0" name="X">Playercontroller.X - 1</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                            </sub-events>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="163960673872119">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="551082070407608" type="Playercontroller">
+                            <param id="0" name="Object">moveF</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action behavior="Platform" id="1" name="Set max speed" sid="297239693019539" type="Playercontroller">
+                            <param id="0" name="Max Speed">180</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="897140163194116" title="Ground Control">
+            <sub-events>
+                <event-block sid="806570464565663">
+                    <conditions>
+                        <condition id="-2" name="Compare Y" sid="222771027360857" type="Playercontroller">
+                            <param id="0" name="Comparison">4</param>
+                            <param id="1" name="Y co-ordinate">GroundCollision.Y</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="363276934069793" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action behavior="Platform" id="1" name="Set max speed" sid="435206666806721" type="Playercontroller">
+                            <param id="0" name="Max Speed">0</param>
+                        </action>
+                        <action id="11" name="Set collisions enabled" sid="276580737201241" type="moveF">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                        <action id="11" name="Set collisions enabled" sid="365391264328952" type="GroundCollision">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="427373916897434" type="System">
+                            <param id="0" name="Seconds">0.5</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="367661132010425">
+                    <conditions>
+                        <condition id="-2" name="Compare Y" sid="938874041396340" type="Playercontroller">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">GroundCollision.Y</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="392793994421159" type="moveF">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                        <action id="-26" name="Move to layer" sid="574372674484308" type="PlayerStatus">
+                            <param id="0" name="Layer">&quot;Player&quot;</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="785482277034864">
+                    <conditions>
+                        <condition id="-1" name="Compare X" sid="278276353823085" type="Ground">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="X co-ordinate">-240</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-1" name="Set X" sid="248235902022334" type="Ground">
+                            <param id="0" name="X">1192</param>
+                        </action>
+                        <action id="4" name="Set animation" sid="747305449187487" type="Ground">
+                            <param id="0" name="Animation">choose(&quot;Flat&quot;,&quot;Flat&quot;,&quot;Flat&quot;,&quot;Hole&quot;,&quot;Flat&quot;,&quot;Flat&quot;,&quot;Flat&quot;,&quot;Hole&quot;,&quot;Bighole&quot;)</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="139988235142940" type="System">
+                            <param id="0" name="Variable">Pipspawn</param>
+                            <param id="1" name="Value">round(random(0,100))</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="988104580884245">
+                    <conditions>
+                        <condition id="-1" name="Compare X" sid="529562910720133" type="mountain">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="X co-ordinate">-240</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-1" name="Set X" sid="717397401989370" type="mountain">
+                            <param id="0" name="X">719</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="261501053704368">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="734511415769724" type="Playercontroller">
+                            <param id="0" name="Object">Platform1</param>
+                        </condition>
+                        <condition id="-2" name="Compare Y" sid="873894784168833" type="Playercontroller">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">Platform1.Y</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="176437315535723" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="248376375878048" type="PlatformCollision1">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="462443571272138">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="368943707238940" type="Playercontroller">
+                            <param id="0" name="Object">Platform1</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="831292688056014" type="PlatformCollision1">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="763147760727401">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="684948717612516" type="Playercontroller">
+                            <param id="0" name="Object">Pipe</param>
+                        </condition>
+                        <condition id="-2" name="Compare Y" sid="553956028298738" type="Playercontroller">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">Pipe.Y</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="150341713087611" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="909985699199519" type="PipeCollision">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="131714555044993">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="327826307887620" type="Playercontroller">
+                            <param id="0" name="Object">Pipe</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="950645452741054" type="PipeCollision">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="990693018409108">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="141274688154240" type="Playercontroller">
+                            <param id="0" name="Object">Platform2</param>
+                        </condition>
+                        <condition id="-2" name="Compare Y" sid="322310608560416" type="Playercontroller">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">Platform2.Y</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="510501933355297" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="471184646621588" type="PlatformCollision2">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="911879008877641">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="579166175020635" type="Playercontroller">
+                            <param id="0" name="Object">Platform2</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="175912906295045" type="PlatformCollision2">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="683141414679578">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="369422846735039" type="Playercontroller">
+                            <param id="0" name="Object">Platform3</param>
+                        </condition>
+                        <condition id="-2" name="Compare Y" sid="686097681147052" type="Playercontroller">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">Platform3.Y</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="168072661697700" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="330690199457965" type="PlatformCollision3">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="801762491589910">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="146828371960287" type="Playercontroller">
+                            <param id="0" name="Object">Platform3</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="924715281335610" type="PlatformCollision3">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="381471985844962">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="438555479725070" type="Playercontroller">
+                            <param id="0" name="Object">Ground</param>
+                        </condition>
+                        <condition id="-2" name="Compare Y" sid="562542524761621" type="Playercontroller">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="Y co-ordinate">Ground.Y</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="545160956572464" type="GroundCollision">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="743399355922711">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="498794884917634" type="Playercontroller">
+                            <param id="0" name="Object">Ground</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="11" name="Set collisions enabled" sid="315647041183028" type="GroundCollision">
+                            <param id="0" name="Collisions">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="930924049237345" title="Out of bound">
+            <sub-events>
+                <event-block any="1" sid="881368741012228">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="343469922053687" type="PlayerStatus">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-1" name="Set X" sid="559777337312296" type="Lifeline">
+                            <param id="0" name="X">-77</param>
+                        </action>
+                        <action behavior="Platform" id="1" name="Set max speed" sid="913896427081414" type="Playercontroller">
+                            <param id="0" name="Max Speed">180</param>
+                        </action>
+                        <action id="11" name="Set collisions enabled" sid="414454217135318" type="moveF">
+                            <param id="0" name="Collisions">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="470427800788075">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="956601401799389" type="Fart">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="522694185671090" type="Fart" />
+                    </actions>
+                </event-block>
+                <event-block sid="729423519813602">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="669100369818512" type="Poop">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="126484738278187" type="Poop" />
+                    </actions>
+                </event-block>
+                <event-block sid="400605030767660">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="982877415722851" type="Points">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="528432841151287" type="Points" />
+                    </actions>
+                </event-block>
+                <event-block sid="110175689072024">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="282257586521630" type="Fartcoin">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="881616570829768" type="Fartcoin" />
+                    </actions>
+                </event-block>
+                <event-block sid="648817775477002">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="945819143255271" type="Pipe">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="825373691945639" type="Pipe" />
+                    </actions>
+                </event-block>
+                <event-block sid="950027748431401">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="147886177905861" type="Fish">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="185503433293507" type="Fish" />
+                    </actions>
+                </event-block>
+                <event-block sid="440603587849494">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="965133614216083" type="Platforms">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="936152618480431" type="Platforms" />
+                    </actions>
+                </event-block>
+                <event-block any="1" sid="870166038001175">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="918593087093432" type="Poop">
+                            <param id="0" name="Object">Destroyer</param>
+                        </condition>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="756623815176444" type="Poop">
+                            <param id="0" name="Object">Ground</param>
+                        </condition>
+                        <condition id="1" name="Is overlapping another object" sid="116262551389556" type="Poop">
+                            <param id="0" name="Object">Pipe</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="247496019896181" type="Poop" />
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="185753508777127" title="Fish Machanic">
+            <sub-events>
+                <event-block sid="935805106739389">
+                    <conditions>
+                        <condition id="2" name="Is playing" sid="647228191612974" type="Ground">
+                            <param id="0" name="Animation">&quot;Hole&quot;</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="382732836156891" type="System">
+                            <param id="0" name="Variable">fish</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">1</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="789930017178128" type="Ground">
+                            <param id="0" name="Object">Fish</param>
+                            <param id="1" name="Layer">&quot;BG&quot;</param>
+                            <param id="2" name="Image point">3</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="809805199183566" type="System">
+                            <param id="0" name="Variable">fish</param>
+                            <param id="1" name="Value">0</param>
+                        </action>
+                        <action id="25" name="Play at object" sid="116413592395991" type="Audio">
+                            <param id="0" name="Audio file">Fish Bites</param>
+                            <param id="1" name="Loop">1</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">Fish</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">100</param>
+                            <param id="6" name="Outer gain">360</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="662019753913281" title="Platform System">
+            <sub-events>
+                <event-block sid="312524865712517">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="255029594996713" type="Playercontroller">
+                            <param id="0" name="Object">moveF</param>
+                        </condition>
+                    </conditions>
+                    <actions />
+                    <sub-events>
+                        <event-block sid="778686889289758">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="843113023879648" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Comparison">2</param>
+                                    <param id="2" name="Value">10</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="0" name="Spawn another object" sid="902381130506612" type="PlatformSpawner1">
+                                    <param id="0" name="Object">Platform1</param>
+                                    <param id="1" name="Layer">&quot;Platforms&quot;</param>
+                                    <param id="2" name="Image point">0</param>
+                                </action>
+                                <action id="-9" name="Set value" sid="173738893797363" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Value">round(random(0,100))</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="912260809341756">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="922691549270254" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Comparison">4</param>
+                                    <param id="2" name="Value">90</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="0" name="Spawn another object" sid="115500942676037" type="PlatformSpawner2">
+                                    <param id="0" name="Object">Platform2</param>
+                                    <param id="1" name="Layer">&quot;Platforms&quot;</param>
+                                    <param id="2" name="Image point">0</param>
+                                </action>
+                                <action id="-9" name="Set value" sid="359470828458176" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Value">round(random(0,100))</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="672271633260231">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="186478136450627" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Comparison">4</param>
+                                    <param id="2" name="Value">45</param>
+                                </condition>
+                                <condition id="-14" name="Compare variable" sid="309328504957970" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Comparison">2</param>
+                                    <param id="2" name="Value">55</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="0" name="Spawn another object" sid="626340830038921" type="PlatformSpawner3">
+                                    <param id="0" name="Object">Platform3</param>
+                                    <param id="1" name="Layer">&quot;Platforms&quot;</param>
+                                    <param id="2" name="Image point">0</param>
+                                </action>
+                                <action id="-9" name="Set value" sid="174950619126990" type="System">
+                                    <param id="0" name="Variable">platformSpawn</param>
+                                    <param id="1" name="Value">round(random(0,100))</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="845635399024644">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="352080166508365" type="Platforms">
+                            <param id="0" name="Object">Platforms</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="921172696672057" type="Platforms" />
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="481442807521048" title="Sewer System">
+            <sub-events>
+                <event-block sid="105908361431699">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="566336285036156" type="Fish">
+                            <param id="0" name="Object">Sewerover</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="951285155548647" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="539494054616839" type="Fish">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-2" name="Set Y" sid="458921381256733" type="Splash">
+                            <param id="0" name="Y">686</param>
+                        </action>
+                        <action id="-26" name="Move to layer" sid="700342679823472" type="Fish">
+                            <param id="0" name="Layer">&quot;BG&quot;</param>
+                        </action>
+                        <action id="0" name="Play" sid="396093157842367" type="Audio">
+                            <param id="0" name="Audio file">Water</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">0</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="840645666197190" type="System">
+                            <param id="0" name="Seconds">2</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="933499360761408" type="Splash" />
+                    </actions>
+                </event-block>
+                <event-block sid="267011545721705">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="844652297243161" type="Shit">
+                            <param id="0" name="Object">Sewerover</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="505253371420271" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="824778390382436" type="Shit">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-2" name="Set Y" sid="895002891180214" type="Splash">
+                            <param id="0" name="Y">686</param>
+                        </action>
+                        <action id="-26" name="Move to layer" sid="255642687783750" type="Shit">
+                            <param id="0" name="Layer">&quot;BG&quot;</param>
+                        </action>
+                        <action id="0" name="Play" sid="477785676405831" type="Audio">
+                            <param id="0" name="Audio file">Poop_Splash</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">0</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="106203946956523" type="System">
+                            <param id="0" name="Seconds">2</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="519304443283099" type="Splash" />
+                    </actions>
+                </event-block>
+                <event-block sid="408951701829856">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="528915151747632" type="PlayerStatus">
+                            <param id="0" name="Object">Sewerover</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="762748488734111" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="224886697665336" type="PlayerStatus">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-2" name="Set Y" sid="758969179110382" type="Splash">
+                            <param id="0" name="Y">686</param>
+                        </action>
+                        <action id="-26" name="Move to layer" sid="606191112153912" type="PlayerStatus">
+                            <param id="0" name="Layer">&quot;BG&quot;</param>
+                        </action>
+                        <action id="0" name="Play" sid="629581373452475" type="Audio">
+                            <param id="0" name="Audio file">Player_Splash</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">0</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="550645811667813" type="System">
+                            <param id="0" name="Seconds">2</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="169680819756260" type="Splash" />
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="639687828160575" title="Pipes System">
+            <sub-events>
+                <event-block sid="540165149842806">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="712441068354364" type="System">
+                            <param id="0" name="Variable">Pipspawn</param>
+                            <param id="1" name="Comparison">2</param>
+                            <param id="2" name="Value">50</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="798858590408049" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="117464224485296" type="Pipspawner">
+                            <param id="0" name="Object">Solidpipe</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="100203164988515" type="Pipspawner">
+                            <param id="0" name="Object">Pipe</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="4" name="Set animation" sid="105401218529473" type="Pipe">
+                            <param id="0" name="Animation">choose(&quot;Brown&quot;,&quot;Red&quot;)</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="472689890091702" type="Pipe">
+                            <param id="0" name="Object">Fart</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="747051865156573">
+                    <conditions>
+                        <condition id="-3" name="Is on-screen" sid="950401104685703" type="Fart" />
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="904488515162078" type="System">
+                            <param id="0" name="Variable">FartID</param>
+                            <param id="1" name="Value">Fart.UID</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="810570693767783">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="113053907937678" type="System">
+                            <param id="0" name="Variable">Fart</param>
+                            <param id="1" name="Comparison">4</param>
+                            <param id="2" name="Value">450</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="646511180125403" type="System">
+                            <param id="0" name="Variable">Farted</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="817664030962234" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-16" name="Wait" sid="871509886656982" type="System">
+                            <param id="0" name="Seconds">0.3</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="857291965757859" type="System">
+                            <param id="0" name="Variable">Farted</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                    </actions>
+                    <sub-events>
+                        <event-block sid="457117992646697">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="963719694306412" type="System">
+                                    <param id="0" name="Variable">Farted</param>
+                                    <param id="1" name="Comparison">0</param>
+                                    <param id="2" name="Value">1</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="4" name="Set animation" sid="425281331547047" type="Fart">
+                                    <param id="0" name="Animation">&quot;Fart&quot;</param>
+                                    <param id="1" name="From">1</param>
+                                </action>
+                                <action id="-9" name="Set value" sid="221217473105783" type="System">
+                                    <param id="0" name="Variable">Farted</param>
+                                    <param id="1" name="Value">0</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="462249957025767">
+                            <conditions>
+                                <condition id="-14" name="Pick by unique ID" sid="313566014156703" type="Fart">
+                                    <param id="0" name="Unique ID">FartID</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="25" name="Play at object" sid="211991638793302" type="Audio">
+                                    <param id="0" name="Audio file">Fart</param>
+                                    <param id="1" name="Loop">0</param>
+                                    <param id="2" name="Volume">0</param>
+                                    <param id="3" name="Object">Fart</param>
+                                    <param id="4" name="Inner angle">360</param>
+                                    <param id="5" name="Outer angle">360</param>
+                                    <param id="6" name="Outer gain">100</param>
+                                    <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="308903235341473">
+                    <conditions>
+                        <condition id="1" inverted="1" name="Is overlapping another object" sid="415009422430262" type="Pipe">
+                            <param id="0" name="Object">Ground</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="804778195253265" type="Pipe" />
+                    </actions>
+                </event-block>
+                <event-block sid="222717177656907">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="548131148134784" type="Solidpipe">
+                            <param id="0" name="Object">Platforms</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="922739734525141" type="Platforms" />
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="976927152986820" title="Poop system">
+            <sub-events>
+                <event-block sid="852586883913471">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="412106129763624" type="System">
+                            <param id="0" name="Variable">poopspawn</param>
+                            <param id="1" name="Comparison">2</param>
+                            <param id="2" name="Value">15</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="768676023238619" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="502749981923835" type="PoopSpawner">
+                            <param id="0" name="Object">Poop</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="582577605209205">
+                    <conditions>
+                        <condition id="2" name="Is playing" sid="165747709642111" type="Poop">
+                            <param id="0" name="Animation">&quot;Walk&quot;</param>
+                        </condition>
+                        <condition id="1" name="Is overlapping another object" sid="212585219728858" type="Playercontroller">
+                            <param id="0" name="Object">Poop</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="710526020286433" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="4" name="Set animation" sid="618077834514802" type="Poop">
+                            <param id="0" name="Animation">&quot;Dead&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                        <action behavior="EaseTweenMod" id="12" name="Pause" sid="173384758675476" type="Poop" />
+                        <action id="0" name="Play" sid="946450300563039" type="Audio">
+                            <param id="0" name="Audio file">Poop_Squeeze</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">0</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-11" name="Add to" sid="487664451836105" type="Score">
+                            <param id="0" name="Instance variable">Score</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="-10" name="Add to" sid="616818717432223" type="System">
+                            <param id="0" name="Variable">Lifecoin</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="469667416687126" type="Poop">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="703850338419444" title="Poop Drop System">
+            <sub-events>
+                <event-block sid="142988576718407">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="179308361942867" type="Shit">
+                            <param id="0" name="Object">Ground</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="281340790720609" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="802072699466526" type="Shit">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="25" name="Play at object" sid="662817400635248" type="Audio">
+                            <param id="0" name="Audio file">Poop_Squeeze</param>
+                            <param id="1" name="Loop">0</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">Shit</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">360</param>
+                            <param id="6" name="Outer gain">100</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="248942636417758" type="Shit" />
+                    </actions>
+                </event-block>
+                <event-block sid="241051572406521">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="243504556757390" type="Shit">
+                            <param id="0" name="Object">Platforms</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="152837912991624" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-16" name="Wait" sid="491001565905574" type="System">
+                            <param id="0" name="Seconds">0.05</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="654140443067231" type="Shit">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="25" name="Play at object" sid="805983570621146" type="Audio">
+                            <param id="0" name="Audio file">Poop_Squeeze</param>
+                            <param id="1" name="Loop">0</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">Shit</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">360</param>
+                            <param id="6" name="Outer gain">100</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="934741323674400" type="Shit">
+                            <param id="0" name="Object">Poop</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="531927777047191" type="Shit" />
+                    </actions>
+                </event-block>
+                <event-block sid="193787486815825">
+                    <conditions>
+                        <condition id="-1" name="Compare X" sid="520839456245556" type="Commode">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="X co-ordinate">-190</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-1" name="Set X" sid="532522680341533" type="Commode">
+                            <param id="0" name="X">550</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="230377931222537">
+                    <conditions>
+                        <condition id="-6" name="Every X seconds" sid="654535415276778" type="System">
+                            <param id="0" name="Interval (seconds)">choose(2,3,4)</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Spawn another object" sid="428946256461754" type="Commode">
+                            <param id="0" name="Object">Shit</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="627529331198674" title="Coin System">
+            <sub-events>
+                <event-block sid="970660351545955">
+                    <conditions>
+                        <condition id="0" name="On collision with another object" sid="352821998660279" type="Playercontroller">
+                            <param id="0" name="Object">Fartcoin</param>
+                        </condition>
+                        <condition id="-7" name="Compare instance variable" sid="483995969407434" type="Fartcoin">
+                            <param id="0" name="Instance variable">Coin</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">1</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action behavior="ScrollTo" id="0" name="Shake" sid="578106079040794" type="Camera">
+                            <param id="0" name="Magnitude">20</param>
+                            <param id="1" name="Duration">0.2</param>
+                            <param id="2" name="Mode">0</param>
+                        </action>
+                        <action id="0" name="Play" sid="411316559690110" type="Audio">
+                            <param id="0" name="Audio file">Bonus</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">0</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-11" name="Add to" sid="828751226826576" type="Score">
+                            <param id="0" name="Instance variable">Score</param>
+                            <param id="1" name="Value">10</param>
+                        </action>
+                        <action id="-10" name="Add to" sid="348060220376866" type="System">
+                            <param id="0" name="Variable">Lifecoin</param>
+                            <param id="1" name="Value">10</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="373243832735791" type="Fartcoin">
+                            <param id="0" name="Object">Fartcoin2</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-12" name="Subtract from" sid="925164280878438" type="Fartcoin">
+                            <param id="0" name="Instance variable">Coin</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="499481317190702" type="Fartcoin" />
+                    </actions>
+                    <sub-events>
+                        <event-block sid="292511635602648">
+                            <conditions>
+                                <condition id="-1" name="Compare X" sid="275279866352077" type="Lifeline">
+                                    <param id="0" name="Comparison">2</param>
+                                    <param id="1" name="X co-ordinate">41</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-1" name="Set X" sid="830179956471276" type="Lifeline">
+                                    <param id="0" name="X">Lifeline.X + 55</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="343268832100094">
+                            <conditions>
+                                <condition id="-1" name="Compare X" sid="967522580604926" type="Lifeline">
+                                    <param id="0" name="Comparison">4</param>
+                                    <param id="1" name="X co-ordinate">41</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-1" name="Set X" sid="437488301506489" type="Lifeline">
+                                    <param id="0" name="X">41</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="808977254726940">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="669779621220072" type="Playercontroller">
+                            <param id="0" name="Object">moveF</param>
+                        </condition>
+                    </conditions>
+                    <actions />
+                    <sub-events>
+                        <event-block sid="991153525520463">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="800798521410969" type="System">
+                                    <param id="0" name="Variable">SpawnCoins</param>
+                                    <param id="1" name="Comparison">2</param>
+                                    <param id="2" name="Value">15</param>
+                                </condition>
+                                <condition id="-4" name="Trigger once while true" sid="130696281912195" type="System" />
+                            </conditions>
+                            <actions>
+                                <action id="-2" name="Set Y" sid="660870237063859" type="Coinspawner">
+                                    <param id="0" name="Y">random(180,450)</param>
+                                </action>
+                                <action id="0" name="Spawn another object" sid="745038422525121" type="Coinspawner">
+                                    <param id="0" name="Object">Fartcoin</param>
+                                    <param id="1" name="Layer">&quot;Background&quot;</param>
+                                    <param id="2" name="Image point">0</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="384812927382371">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="999715237570255" type="System">
+                                    <param id="0" name="Variable">Points</param>
+                                    <param id="1" name="Comparison">0</param>
+                                    <param id="2" name="Value">1</param>
+                                </condition>
+                                <condition id="-4" name="Trigger once while true" sid="776164222359698" type="System" />
+                            </conditions>
+                            <actions>
+                                <action id="-2" name="Set Y" sid="760067057518024" type="pointsspawner">
+                                    <param id="0" name="Y">choose(286,386,486,586)</param>
+                                </action>
+                                <action id="0" name="Spawn another object" sid="835939105932692" type="pointsspawner">
+                                    <param id="0" name="Object">Points</param>
+                                    <param id="1" name="Layer">&quot;Background&quot;</param>
+                                    <param id="2" name="Image point">0</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="677059498335978">
+                            <conditions>
+                                <condition id="-14" name="Compare variable" sid="601072464387852" type="System">
+                                    <param id="0" name="Variable">Lifecoin</param>
+                                    <param id="1" name="Comparison">5</param>
+                                    <param id="2" name="Value">500</param>
+                                </condition>
+                                <condition id="-4" name="Trigger once while true" sid="103874315730665" type="System" />
+                            </conditions>
+                            <actions>
+                                <action id="-2" name="Set Y" sid="587010435345445" type="pointsspawner">
+                                    <param id="0" name="Y">choose(370,500)</param>
+                                </action>
+                                <action id="0" name="Spawn another object" sid="339530796973401" type="pointsspawner">
+                                    <param id="0" name="Object">WTFCoin</param>
+                                    <param id="1" name="Layer">&quot;Background&quot;</param>
+                                    <param id="2" name="Image point">0</param>
+                                </action>
+                                <action id="-9" name="Set value" sid="514520503273152" type="System">
+                                    <param id="0" name="Variable">Lifecoin</param>
+                                    <param id="1" name="Value">0</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+                <event-block sid="563953703133107">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="809382898140448" type="Points">
+                            <param id="0" name="Object">Grounditems</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="467927752622877" type="Points" />
+                    </actions>
+                </event-block>
+                <event-block sid="288037604218474">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="401746890343089" type="Playercontroller">
+                            <param id="0" name="Object">Points</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Destroy" sid="351809883595666" type="Points" />
+                        <action id="0" name="Play" sid="106054531644517" type="Audio">
+                            <param id="0" name="Audio file">Coin</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">0</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-11" name="Add to" sid="405386886576992" type="Score">
+                            <param id="0" name="Instance variable">Score</param>
+                            <param id="1" name="Value">5</param>
+                        </action>
+                        <action id="-10" name="Add to" sid="706538806013235" type="System">
+                            <param id="0" name="Variable">Lifecoin</param>
+                            <param id="1" name="Value">5</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="374780976593446">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="410729098446697" type="Playercontroller">
+                            <param id="0" name="Object">WTFCoin</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="403533123357076" type="System" />
+                    </conditions>
+                    <actions>
+                        <action behavior="ScrollTo" id="0" name="Shake" sid="402931318239650" type="Camera">
+                            <param id="0" name="Magnitude">20</param>
+                            <param id="1" name="Duration">0.2</param>
+                            <param id="2" name="Mode">0</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="249654796700551" type="PlayerStatus">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">1.0</param>
+                        </action>
+                        <action id="25" name="Play at object" sid="488673761172850" type="Audio">
+                            <param id="0" name="Audio file">Revive</param>
+                            <param id="1" name="Loop">0</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">PlayerStatus</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">360</param>
+                            <param id="6" name="Outer gain">50</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="391662334959820" type="WTFCoin" />
+                    </actions>
+                    <sub-events>
+                        <event-block sid="450620669457856">
+                            <conditions>
+                                <condition id="-19" name="On destroyed" sid="324675268564599" type="WTFCoin" />
+                            </conditions>
+                            <actions />
+                            <sub-events>
+                                <event-block sid="965487198143440">
+                                    <conditions>
+                                        <condition id="-14" name="Compare variable" sid="943196341016607" type="System">
+                                            <param id="0" name="Variable">Lifenumber</param>
+                                            <param id="1" name="Comparison">0</param>
+                                            <param id="2" name="Value">27</param>
+                                        </condition>
+                                    </conditions>
+                                    <actions>
+                                        <action id="-11" name="Add to" sid="711938279233935" type="Score">
+                                            <param id="0" name="Instance variable">Score</param>
+                                            <param id="1" name="Value">100</param>
+                                        </action>
+                                        <action id="-10" name="Add to" sid="540649301592174" type="System">
+                                            <param id="0" name="Variable">Lifecoin</param>
+                                            <param id="1" name="Value">100</param>
+                                        </action>
+                                    </actions>
+                                </event-block>
+                                <event-block sid="886096832872348">
+                                    <conditions>
+                                        <condition id="-14" name="Compare variable" sid="770042568282036" type="System">
+                                            <param id="0" name="Variable">Lifenumber</param>
+                                            <param id="1" name="Comparison">2</param>
+                                            <param id="2" name="Value">27</param>
+                                        </condition>
+                                    </conditions>
+                                    <actions>
+                                        <action id="-10" name="Add to" sid="669258054419561" type="System">
+                                            <param id="0" name="Variable">Lifenumber</param>
+                                            <param id="1" name="Value">1</param>
+                                        </action>
+                                    </actions>
+                                    <sub-events>
+                                        <event-block sid="237283005269973">
+                                            <conditions>
+                                                <condition id="-14" name="Pick by unique ID" sid="989877534483021" type="Life">
+                                                    <param id="0" name="Unique ID">Lifenumber</param>
+                                                </condition>
+                                            </conditions>
+                                            <actions>
+                                                <action behavior="Flash" id="0" name="Flash" sid="248966883295030" type="Life">
+                                                    <param id="0" name="&apos;On&apos; time">0.1</param>
+                                                    <param id="1" name="&apos;Off&apos; time">0.1</param>
+                                                    <param id="2" name="Duration">1.0</param>
+                                                </action>
+                                                <action id="-16" name="Set opacity" sid="653329657406717" type="Life">
+                                                    <param id="0" name="Opacity">100</param>
+                                                </action>
+                                            </actions>
+                                        </event-block>
+                                    </sub-events>
+                                </event-block>
+                            </sub-events>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="729967401767159" title="Damage system">
+            <sub-events>
+                <event-block sid="986742427584590">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="928591709777938" type="Playercontroller">
+                            <param id="0" name="Object">Shit</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="577089705409036" type="System" />
+                        <condition behavior="Flash" id="0" inverted="1" name="Is flashing" sid="146513966445111" type="PlayerStatus" />
+                    </conditions>
+                    <actions>
+                        <action id="25" name="Play at object" sid="173153672853107" type="Audio">
+                            <param id="0" name="Audio file">Poop_Hit</param>
+                            <param id="1" name="Loop">0</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">Shit</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">360</param>
+                            <param id="6" name="Outer gain">100</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action behavior="ScrollTo" id="0" name="Shake" sid="143243627275873" type="Camera">
+                            <param id="0" name="Magnitude">20</param>
+                            <param id="1" name="Duration">0.4</param>
+                            <param id="2" name="Mode">0</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="717390202935833" type="PlayerStatus">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">0.5</param>
+                        </action>
+                        <action id="-1" name="Set X" sid="852804506066935" type="Lifeline">
+                            <param id="0" name="X">Lifeline.X - 27.5</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="485996989011472" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Value">choose(1,2)</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="510132300955420" type="Shit">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="317538629628517" type="Shit">
+                            <param id="0" name="Object">Poop</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="233153060599912" type="Shit" />
+                    </actions>
+                </event-block>
+                <event-block sid="669259687276470">
+                    <conditions>
+                        <condition id="0" name="On collision with another object" sid="997046102317400" type="Playercontroller">
+                            <param id="0" name="Object">Fish</param>
+                        </condition>
+                        <condition behavior="Flash" id="0" inverted="1" name="Is flashing" sid="545588905186548" type="PlayerStatus" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Play" sid="974438511063187" type="Audio">
+                            <param id="0" name="Audio file">Kick</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">10</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action behavior="ScrollTo" id="0" name="Shake" sid="640432095739390" type="Camera">
+                            <param id="0" name="Magnitude">20</param>
+                            <param id="1" name="Duration">0.4</param>
+                            <param id="2" name="Mode">0</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="206413089463035" type="PlayerStatus">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">0.5</param>
+                        </action>
+                        <action id="-1" name="Set X" sid="388317246317336" type="Lifeline">
+                            <param id="0" name="X">Lifeline.X - 55</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="763640818675373" type="Shit">
+                            <param id="0" name="Object">Splash</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">0</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="691063638693467" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Value">choose(1,2)</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="411555551336975">
+                    <conditions>
+                        <condition id="2" name="Is playing" sid="894093728223261" type="Poop">
+                            <param id="0" name="Animation">&quot;Walk&quot;</param>
+                        </condition>
+                        <condition behavior="Platform" id="2" name="Is on floor" sid="389571688584486" type="Playercontroller" />
+                        <condition id="1" name="Is overlapping another object" sid="921938591352594" type="Damagehit">
+                            <param id="0" name="Object">Poop</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="488308456090899" type="System" />
+                        <condition behavior="Flash" id="0" inverted="1" name="Is flashing" sid="649562614424541" type="PlayerStatus" />
+                    </conditions>
+                    <actions>
+                        <action behavior="ScrollTo" id="0" name="Shake" sid="339710138610362" type="Camera">
+                            <param id="0" name="Magnitude">10</param>
+                            <param id="1" name="Duration">0.4</param>
+                            <param id="2" name="Mode">0</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="677234737055406" type="PlayerStatus">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">1.0</param>
+                        </action>
+                        <action id="-1" name="Set X" sid="847995150722083" type="Lifeline">
+                            <param id="0" name="X">Lifeline.X - 27.5</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="255933556575000" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Value">choose(1,2)</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="725547034230137">
+                    <conditions>
+                        <condition id="1" name="Is overlapping another object" sid="719353992673044" type="Playercontroller">
+                            <param id="0" name="Object">Fart</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="334308575521160" type="System" />
+                        <condition behavior="Flash" id="0" inverted="1" name="Is flashing" sid="589051958291643" type="PlayerStatus" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Play" sid="300647268304764" type="Audio">
+                            <param id="0" name="Audio file">Kick</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">10</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action behavior="ScrollTo" id="0" name="Shake" sid="947791312470643" type="Camera">
+                            <param id="0" name="Magnitude">20</param>
+                            <param id="1" name="Duration">0.4</param>
+                            <param id="2" name="Mode">0</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="235082748358388" type="PlayerStatus">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">0.5</param>
+                        </action>
+                        <action id="-1" name="Set X" sid="875665731808395" type="Lifeline">
+                            <param id="0" name="X">Lifeline.X - 55</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="594896436761067" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Value">choose(1,2)</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="455744234742220">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="723996474845877" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">1</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="669538651464901" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Play" sid="982585754218210" type="Audio">
+                            <param id="0" name="Audio file">Hurt1</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">10</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="137815115122719" type="System">
+                            <param id="0" name="Seconds">1.0</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="672545908712284" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Value">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="451848950461428">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="162295998156344" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">2</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="840681676771885" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="0" name="Play" sid="365586966953641" type="Audio">
+                            <param id="0" name="Audio file">Hurt2</param>
+                            <param id="2" name="Loop">0</param>
+                            <param id="3" name="Volume">10</param>
+                            <param id="1" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="721427265170926" type="System">
+                            <param id="0" name="Seconds">1.0</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="866899955884506" type="System">
+                            <param id="0" name="Variable">Hitsound</param>
+                            <param id="1" name="Value">0</param>
+                        </action>
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="184184135137094" title="Life System">
+            <sub-events>
+                <event-block sid="660220770987697">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="158023824598589" type="System">
+                            <param id="0" name="Variable">Lifenumber</param>
+                            <param id="1" name="Comparison">2</param>
+                            <param id="2" name="Value">25</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="741821258580318" type="System" />
+                        <condition id="-14" name="Pick by unique ID" sid="297111808369595" type="Life">
+                            <param id="0" name="Unique ID">Lifenumber +1</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action behavior="Flash" id="0" name="Flash" sid="427266112566832" type="Life">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">1.0</param>
+                        </action>
+                        <action id="-16" name="Set opacity" sid="610370024110895" type="Life">
+                            <param id="0" name="Opacity">20</param>
+                        </action>
+                        <action id="4" name="Set animation" sid="382044771329296" type="Info">
+                            <param id="0" name="Animation">&quot;Gameover&quot;</param>
+                            <param id="1" name="From">1</param>
+                        </action>
+                        <action id="-15" name="Set visible" sid="454034306116446" type="Score2">
+                            <param id="0" name="Visibility">1</param>
+                        </action>
+                        <action id="-4" name="Set layer visible" sid="950190015695541" type="System">
+                            <param id="0" name="Layer">&quot;Info&quot;</param>
+                            <param id="1" name="Visibility">1</param>
+                        </action>
+                        <action id="0" name="Set text" sid="565506265227462" type="Score2">
+                            <param id="0" name="Text">Score.Score</param>
+                        </action>
+                        <action id="6" name="Stop" sid="182143949425335" type="Audio">
+                            <param id="0" name="Tag">&quot;BGM&quot;</param>
+                        </action>
+                        <action id="25" name="Play at object" sid="503101172977754" type="Audio">
+                            <param id="0" name="Audio file">Gameover</param>
+                            <param id="1" name="Loop">0</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">PlayerStatus</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">360</param>
+                            <param id="6" name="Outer gain">50</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="17" name="Execute Javascript" sid="400247743314467" type="Browser">
+                            <param id="0" name="Javascript">&quot;window.ogp.savePoints(&quot;&amp;Score.Score&amp;&quot;)&quot;</param>
+                        </action>
+                        <action id="17" name="Execute Javascript" sid="225281920345079" type="Browser">
+                            <param id="0" name="Javascript">&quot;window.parent.postMessage({type: &apos;SEND_SCORE&apos;, score: &quot;&amp;Score.Score&amp;&quot;, game: 205}, &apos;*&apos;);&quot;</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="347123796110824">
+                    <conditions>
+                        <condition id="-1" name="Compare X" sid="210352952412584" type="Lifeline">
+                            <param id="0" name="Comparison">2</param>
+                            <param id="1" name="X co-ordinate">-60</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="565194838474763" type="System">
+                            <param id="0" name="Variable">Revive</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">0</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="466618248871044" type="System" />
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="966718203462533" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="-11" name="Subtract from" sid="436442910012611" type="System">
+                            <param id="0" name="Variable">Lifenumber</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="427086330325268" type="System">
+                            <param id="0" name="Seconds">0.5</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="801273601439093" type="System">
+                            <param id="0" name="Variable">Revive</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="765621612464540">
+                    <conditions>
+                        <condition id="-14" name="Compare variable" sid="397107878787487" type="System">
+                            <param id="0" name="Variable">Revive</param>
+                            <param id="1" name="Comparison">0</param>
+                            <param id="2" name="Value">1</param>
+                        </condition>
+                        <condition id="-14" name="Compare variable" sid="733114993398207" type="System">
+                            <param id="0" name="Variable">Lifenumber</param>
+                            <param id="1" name="Comparison">5</param>
+                            <param id="2" name="Value">25</param>
+                        </condition>
+                        <condition id="-4" name="Trigger once while true" sid="346156972728886" type="System" />
+                        <condition id="-14" name="Pick by unique ID" sid="901199562353626" type="Life">
+                            <param id="0" name="Unique ID">Lifenumber +1</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="25" name="Play at object" sid="258434343445460" type="Audio">
+                            <param id="0" name="Audio file">Revive</param>
+                            <param id="1" name="Loop">0</param>
+                            <param id="2" name="Volume">0</param>
+                            <param id="3" name="Object">PlayerStatus</param>
+                            <param id="4" name="Inner angle">360</param>
+                            <param id="5" name="Outer angle">360</param>
+                            <param id="6" name="Outer gain">50</param>
+                            <param id="7" name="Tag (optional)">&quot;&quot;</param>
+                        </action>
+                        <action id="-16" name="Wait" sid="623275598197203" type="System">
+                            <param id="0" name="Seconds">0.5</param>
+                        </action>
+                        <action id="-1" name="Set X" sid="728683653749861" type="Lifeline">
+                            <param id="0" name="X">41</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="545687542100453" type="Lifeline">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">1.0</param>
+                        </action>
+                        <action id="0" name="Spawn another object" sid="733846811608471" type="PlayerStatus">
+                            <param id="0" name="Object">Particles</param>
+                            <param id="1" name="Layer">&quot;Background&quot;</param>
+                            <param id="2" name="Image point">1</param>
+                        </action>
+                        <action behavior="Flash" id="0" name="Flash" sid="817407789073987" type="Life">
+                            <param id="0" name="&apos;On&apos; time">0.1</param>
+                            <param id="1" name="&apos;Off&apos; time">0.1</param>
+                            <param id="2" name="Duration">1.0</param>
+                        </action>
+                        <action id="-16" name="Set opacity" sid="132857280897837" type="Life">
+                            <param id="0" name="Opacity">20</param>
+                        </action>
+                        <action behavior="Platform" id="1" name="Set max speed" sid="900187552979634" type="Playercontroller">
+                            <param id="0" name="Max Speed">0</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="119427931135781" type="System">
+                            <param id="0" name="Variable">Revive</param>
+                            <param id="1" name="Value">0</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="887867373616296" type="System">
+                            <param id="0" name="Variable">Slip</param>
+                            <param id="1" name="Value">0</param>
+                        </action>
+                    </actions>
+                    <sub-events>
+                        <event-block sid="787607696498942">
+                            <conditions>
+                                <condition id="-1" name="Compare X" sid="474088279519589" type="Ground">
+                                    <param id="0" name="Comparison">3</param>
+                                    <param id="1" name="X co-ordinate">340</param>
+                                </condition>
+                                <condition id="-1" name="Compare X" sid="583314345515773" type="Ground">
+                                    <param id="0" name="Comparison">4</param>
+                                    <param id="1" name="X co-ordinate">-80</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-4" name="Set position to another object" sid="128463279450400" type="Playercontroller">
+                                    <param id="0" name="Object">Ground</param>
+                                    <param id="1" name="Image point (optional)">1</param>
+                                </action>
+                                <action behavior="Flash" id="0" name="Flash" sid="614439019881730" type="PlayerStatus">
+                                    <param id="0" name="&apos;On&apos; time">0.1</param>
+                                    <param id="1" name="&apos;Off&apos; time">0.1</param>
+                                    <param id="2" name="Duration">1.0</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                        <event-block sid="684335179250212">
+                            <conditions>
+                                <condition id="-1" name="Compare X" sid="213790748353757" type="Ground">
+                                    <param id="0" name="Comparison">2</param>
+                                    <param id="1" name="X co-ordinate">520</param>
+                                </condition>
+                                <condition id="-1" name="Compare X" sid="815917951433927" type="Ground">
+                                    <param id="0" name="Comparison">4</param>
+                                    <param id="1" name="X co-ordinate">340</param>
+                                </condition>
+                            </conditions>
+                            <actions>
+                                <action id="-4" name="Set position to another object" sid="129263048535389" type="Playercontroller">
+                                    <param id="0" name="Object">Ground</param>
+                                    <param id="1" name="Image point (optional)">2</param>
+                                </action>
+                                <action behavior="Flash" id="0" name="Flash" sid="236762728603007" type="PlayerStatus">
+                                    <param id="0" name="&apos;On&apos; time">0.1</param>
+                                    <param id="1" name="&apos;Off&apos; time">0.1</param>
+                                    <param id="2" name="Duration">1.0</param>
+                                </action>
+                            </actions>
+                        </event-block>
+                    </sub-events>
+                </event-block>
+            </sub-events>
+        </event-group>
+        <event-group description="" sid="665915621637233" title="Timers">
+            <sub-events>
+                <event-block sid="779949752384549">
+                    <conditions>
+                        <condition id="-6" name="Every X seconds" sid="634556885470941" type="System">
+                            <param id="0" name="Interval (seconds)">1</param>
+                        </condition>
+                        <condition id="1" name="Is overlapping another object" sid="394758724065955" type="Playercontroller">
+                            <param id="0" name="Object">moveF</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="928390185549031" type="System">
+                            <param id="0" name="Variable">platformSpawn</param>
+                            <param id="1" name="Value">round(random(0,100))</param>
+                        </action>
+                        <action id="-9" name="Set value" sid="837426043429234" type="System">
+                            <param id="0" name="Variable">poopspawn</param>
+                            <param id="1" name="Value">round(random(0,100))</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="250477519938701">
+                    <conditions>
+                        <condition id="-6" name="Every X seconds" sid="253826022568884" type="System">
+                            <param id="0" name="Interval (seconds)">0.5</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="372325660403797" type="System">
+                            <param id="0" name="Variable">Fart</param>
+                            <param id="1" name="Value">round(random(0,500))</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="607742347023905">
+                    <conditions>
+                        <condition id="-6" name="Every X seconds" sid="426372562345221" type="System">
+                            <param id="0" name="Interval (seconds)">3</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="170155183879934" type="System">
+                            <param id="0" name="Variable">SpawnCoins</param>
+                            <param id="1" name="Value">round(random(0,100))</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="642051016511980">
+                    <conditions>
+                        <condition id="-6" name="Every X seconds" sid="917594319690976" type="System">
+                            <param id="0" name="Interval (seconds)">0.2</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="658217734899392" type="System">
+                            <param id="0" name="Variable">Points</param>
+                            <param id="1" name="Value">choose(1,0)</param>
+                        </action>
+                    </actions>
+                </event-block>
+                <event-block sid="945686591101723">
+                    <conditions>
+                        <condition id="-6" name="Every X seconds" sid="279517028014887" type="System">
+                            <param id="0" name="Interval (seconds)">choose(5,4,3,5,5,3,6,4)</param>
+                        </condition>
+                    </conditions>
+                    <actions>
+                        <action id="-9" name="Set value" sid="403559911101990" type="System">
+                            <param id="0" name="Variable">fish</param>
+                            <param id="1" name="Value">1</param>
+                        </action>
+                        <action id="-9" name="Destroy" sid="340839290170177" type="Fish" />
+                    </actions>
+                </event-block>
+            </sub-events>
+        </event-group>
+    </events>
+</c2eventsheet>

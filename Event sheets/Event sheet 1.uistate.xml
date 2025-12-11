@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2uistate>
+    <!--This is a UI state file - its content describes the user interface settings when the event sheet was last open.
+It is entirely optional and the project will load without it.  If you are placing the project under source control,
+you probably do not want to add any .uistate.xml files to the repository.-->
+    <show-addaction-links>1</show-addaction-links>
+    <scroll-pos>0</scroll-pos>
+    <conditions-column>418</conditions-column>
+    <actions-namecolumn>138</actions-namecolumn>
+    <condition-namecolumns>
+        <nest>133</nest>
+        <nest>85</nest>
+        <nest>80</nest>
+        <nest>80</nest>
+        <nest>68</nest>
+        <nest>50</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>40</nest>
+        <nest>24</nest>
+        <nest>22</nest>
+        <nest>21</nest>
+    </condition-namecolumns>
+    <events>
+        <event collapsed="1" sid="947121964050522" />
+        <event collapsed="1" sid="897140163194116" />
+        <event collapsed="1" sid="930924049237345" />
+        <event collapsed="1" sid="185753508777127" />
+        <event collapsed="1" sid="662019753913281" />
+        <event collapsed="1" sid="481442807521048" />
+        <event collapsed="1" sid="639687828160575" />
+        <event collapsed="1" sid="976927152986820" />
+        <event collapsed="1" sid="703850338419444" />
+        <event collapsed="1" sid="627529331198674" />
+        <event collapsed="1" sid="374780976593446" />
+        <event collapsed="1" sid="729967401767159" />
+        <event collapsed="1" sid="665915621637233" />
+    </events>
+</c2uistate>
